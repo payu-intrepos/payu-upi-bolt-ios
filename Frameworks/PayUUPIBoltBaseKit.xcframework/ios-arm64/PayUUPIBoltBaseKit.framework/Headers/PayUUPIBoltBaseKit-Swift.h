@@ -309,14 +309,13 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit24PayUUPIBoltAccountDetail")
 @interface PayUUPIBoltAccountDetail : NSObject <NSCopying>
 @property (nonatomic, copy) NSString * _Nullable accountId;
+@property (nonatomic, copy) NSString * _Nullable fullAccountNo;
 @property (nonatomic, copy) NSString * _Nullable accountNo;
 @property (nonatomic, copy) NSString * _Nullable accountName;
 @property (nonatomic, copy) NSString * _Nullable accountType;
 @property (nonatomic, copy) NSString * _Nullable bankId;
 @property (nonatomic, copy) NSString * _Nullable bankName;
 @property (nonatomic, copy) NSString * _Nullable bankCode;
-@property (nonatomic, copy) NSString * _Nullable credentialType;
-@property (nonatomic, copy) NSString * _Nullable credentialLength;
 @property (nonatomic, copy) NSString * _Nullable aeba;
 @property (nonatomic, copy) NSString * _Nullable mmid;
 @property (nonatomic, copy) NSString * _Nullable mbeba;
@@ -324,12 +323,12 @@ SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit24PayUUPIBoltAccountDetail")
 @property (nonatomic, copy) NSString * _Nullable ifsc;
 @property (nonatomic, copy) NSString * _Nullable iin;
 @property (nonatomic, copy) NSString * _Nullable formatType;
-@property (nonatomic, copy) NSString * _Nullable atmdLength;
-@property (nonatomic, copy) NSString * _Nullable otpdLength;
-@property (nonatomic, copy) NSString * _Nullable dLength;
-@property (nonatomic, copy) NSString * _Nullable atmdType;
-@property (nonatomic, copy) NSString * _Nullable otpdType;
-@property (nonatomic, copy) NSString * _Nullable dType;
+@property (nonatomic, copy) NSString * _Nullable atmPinLength;
+@property (nonatomic, copy) NSString * _Nullable otpLength;
+@property (nonatomic, copy) NSString * _Nullable credentialLength;
+@property (nonatomic, copy) NSString * _Nullable credentialType;
+@property (nonatomic, copy) NSString * _Nullable atmCredentialType;
+@property (nonatomic, copy) NSString * _Nullable otpCredentialType;
 @property (nonatomic, copy) NSString * _Nullable vpa;
 @property (nonatomic, copy) NSString * _Nullable defVPAStatus;
 @property (nonatomic, copy) NSString * _Nullable defaultFlag;
@@ -405,7 +404,6 @@ SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit31PayUUPIBoltBalanceEnquiryDetail")
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
-@class PayUUPIBoltBankVersionDetail;
 SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit21PayUUPIBoltBankDetail")
 @interface PayUUPIBoltBankDetail : NSObject
 @property (nonatomic, copy) NSString * _Nullable bankId;
@@ -416,8 +414,11 @@ SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit21PayUUPIBoltBankDetail")
 @property (nonatomic, copy) NSString * _Nullable iin;
 @property (nonatomic, copy) NSString * _Nullable formatType;
 @property (nonatomic, copy) NSString * _Nullable logo;
-@property (nonatomic, copy) NSArray<PayUUPIBoltBankVersionDetail *> * _Nullable versionList;
-- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@property (nonatomic) BOOL isCreditSupported;
+@property (nonatomic) BOOL isUPICreditLineSupported;
+- (nonnull instancetype)initWithBankId:(NSString * _Nullable)bankId bankName:(NSString * _Nullable)bankName ifsc:(NSString * _Nullable)ifsc bankCode:(NSString * _Nullable)bankCode statusCode:(NSString * _Nullable)statusCode iin:(NSString * _Nullable)iin formatType:(NSString * _Nullable)formatType logo:(NSString * _Nullable)logo isCreditSupported:(BOOL)isCreditSupported isUPICreditLineSupported:(BOOL)isUPICreditLineSupported OBJC_DESIGNATED_INITIALIZER;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
 @class PayUUPIBoltRequestInfo;
@@ -428,13 +429,6 @@ SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit19PayUUPIBoltBankInfo")
 @property (nonatomic, copy) NSString * _Nullable statusCode;
 @property (nonatomic, strong) PayUUPIBoltRequestInfo * _Nullable requestInfo;
 @property (nonatomic, copy) NSArray<PayUUPIBoltBankDetail *> * _Nullable bankList;
-- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
-@end
-
-SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit28PayUUPIBoltBankVersionDetail")
-@interface PayUUPIBoltBankVersionDetail : NSObject
-@property (nonatomic, copy) NSString * _Nullable no;
-@property (nonatomic, copy) NSString * _Nullable desc;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
@@ -458,6 +452,16 @@ SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit21PayUUPIBoltBaseConfig")
 SWIFT_PROTOCOL("_TtP18PayUUPIBoltBaseKit23PayUUPIBoltBaseDelegate_")
 @protocol PayUUPIBoltBaseDelegate
 - (void)onPayUHandleRetryFor:(NSInteger)errorCode errorMessage:(NSString * _Nonnull)errorMessage onCompletion:(void (^ _Nonnull)(BOOL))onCompletion;
+@end
+
+SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit28PayUUPIBoltBeneficiaryParams")
+@interface PayUUPIBoltBeneficiaryParams : NSObject <NSCopying>
+@property (nonatomic, copy) NSString * _Nonnull accountNumber;
+@property (nonatomic, copy) NSString * _Nonnull ifsc;
+- (nonnull instancetype)initWithAccountNumber:(NSString * _Nonnull)accountNumber ifsc:(NSString * _Nonnull)ifsc OBJC_DESIGNATED_INITIALIZER;
+- (id _Nonnull)copyWithZone:(struct _NSZone * _Nullable)zone SWIFT_WARN_UNUSED_RESULT;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
 SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit21PayUUPIBoltChangeMPIN")
@@ -704,6 +708,7 @@ SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit29PayUUPIBoltPayeeAccountDetail")
 @property (nonatomic, copy) NSString * _Nullable merchantId;
 @property (nonatomic, copy) NSString * _Nullable mcc;
 @property (nonatomic, copy) NSString * _Nullable note;
+@property (nonatomic, copy) NSString * _Nullable npciTxnId;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
@@ -722,6 +727,7 @@ SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit24PayUUPIBoltPaymentParams")
 @property (nonatomic, copy) NSString * _Nonnull purpose;
 @property (nonatomic, strong) PayUUPIBoltAccountDetail * _Nullable payerAccountDetail;
 @property (nonatomic, strong) PayUUPIBoltPayeeAccountDetail * _Nullable payeeAccountDetail;
+@property (nonatomic, copy) NSArray<PayUUPIBoltBeneficiaryParams *> * _Nullable beneficiaryDetails;
 - (nonnull instancetype)initWithTxnId:(NSString * _Nonnull)txnId amount:(NSString * _Nonnull)amount productInfo:(NSString * _Nonnull)productInfo firstName:(NSString * _Nonnull)firstName surl:(NSString * _Nonnull)surl furl:(NSString * _Nonnull)furl OBJC_DESIGNATED_INITIALIZER;
 - (id _Nonnull)copyWithZone:(struct _NSZone * _Nullable)zone SWIFT_WARN_UNUSED_RESULT;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
@@ -874,7 +880,6 @@ SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit19PayUUPIBoltUserInfo")
 @property (nonatomic, copy) NSString * _Nullable name;
 @property (nonatomic, copy) NSString * _Nullable isMerchant;
 @property (nonatomic, copy) NSString * _Nullable showMerchant;
-@property (nonatomic) BOOL defVPAStatus;
 @property (nonatomic, copy) NSString * _Nullable defaultFlag;
 @property (nonatomic, copy) NSString * _Nullable custid;
 @property (nonatomic, copy) NSString * _Nullable accId;
@@ -935,12 +940,15 @@ SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit27PayUUPIDisputeComplaintInfo")
 
 SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit31PayUUPIUserProfileAccountDetail")
 @interface PayUUPIUserProfileAccountDetail : NSObject
-@property (nonatomic, copy) NSString * _Nullable crdLength;
-@property (nonatomic, copy) NSString * _Nullable accountType;
-@property (nonatomic, copy) NSString * _Nullable atmdLength;
+@property (nonatomic, copy) NSString * _Nullable credentialLength;
+@property (nonatomic, copy) NSString * _Nullable credentialType;
+@property (nonatomic, copy) NSString * _Nullable atmPinLength;
+@property (nonatomic, copy) NSString * _Nullable atmDataType;
+@property (nonatomic, copy) NSString * _Nullable otpLength;
+@property (nonatomic, copy) NSString * _Nullable otpDataType;
 @property (nonatomic, copy) NSString * _Nullable accountNo;
+@property (nonatomic, copy) NSString * _Nullable accountType;
 @property (nonatomic, copy) NSString * _Nullable preferredFlag;
-@property (nonatomic, copy) NSString * _Nullable otpdLength;
 @property (nonatomic, copy) NSString * _Nullable accName;
 @property (nonatomic, copy) NSString * _Nullable bankName;
 @property (nonatomic) BOOL mpinFlag;
@@ -950,7 +958,6 @@ SWIFT_CLASS("_TtC18PayUUPIBoltBaseKit31PayUUPIUserProfileAccountDetail")
 @property (nonatomic, copy) NSString * _Nullable bankId;
 @property (nonatomic) BOOL aepsFlag;
 @property (nonatomic, copy) NSString * _Nullable accountId;
-@property (nonatomic, copy) NSString * _Nullable crdType;
 @property (nonatomic, copy) NSString * _Nullable formatType;
 @property (nonatomic, copy) NSString * _Nullable intlAccFlag;
 @property (nonatomic, copy) NSString * _Nullable virtualAddress;

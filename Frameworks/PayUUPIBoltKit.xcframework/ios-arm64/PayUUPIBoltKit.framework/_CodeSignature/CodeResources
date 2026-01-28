@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/PayUUPIBoltKit-Swift.h</key>
 		<data>
-		3zQd+MZ5zFElQO5g0cwofzb9hnE=
+		FNpWOkTvtqWDnyBSNwjonBMAsLo=
 		</data>
 		<key>Headers/PayUUPIBoltKit.h</key>
 		<data>
@@ -14,15 +14,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		wpPN5W0RiadaO5FNj/PH2gCC1Tw=
+		iiYrPp7OmBpWs/7Ag0w7KdQQg/8=
 		</data>
 		<key>Modules/PayUUPIBoltKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		mOV/Wn11WlnQ3kcCIylVD2oJO2U=
+		FDBDZnARcnHhKyeTblepEPhZ1Uw=
 		</data>
 		<key>Modules/PayUUPIBoltKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		73eTlAVVLzCd0MDfb0a3SW+FPUY=
+		gdR4bEmXQHpOm76eungVUOpnVzY=
 		</data>
 		<key>Modules/PayUUPIBoltKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/PayUUPIBoltKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		73eTlAVVLzCd0MDfb0a3SW+FPUY=
+		gdR4bEmXQHpOm76eungVUOpnVzY=
 		</data>
 		<key>Modules/PayUUPIBoltKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		T+sqIwdeAAUA0G7sa4eYU2Pne+0=
+		IwEdVX+9Y3AJn8mY5o2glk4np9g=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -51,7 +51,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1UsdfS+vVUItqzCQ9YwJ64R2qTwcQV7tzvihO+Jmj6g=
+			Nk6hV7e9dn4IeFSH0IQCd2xJ1/x6bkiMydmoTOdLEiM=
 			</data>
 		</dict>
 		<key>Headers/PayUUPIBoltKit.h</key>
@@ -65,14 +65,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qFpveimPtov0nKWndWBHHdlZUhhz+kQHBGdk0xggQkQ=
+			sbiVu3Vhnhh4aAJQxjO0RkMLr9iVKZ+GZt5kz+K6ZL8=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d9N7lop6qifrR8k2IyWpkH7yDtRrOPmbZa6+T+qTB/0=
+			ZZuM7lOHGCI2IYlvZ3IzPP8uiS+TZmZsxpe/Sb6v7D0=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -86,14 +86,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			d9N7lop6qifrR8k2IyWpkH7yDtRrOPmbZa6+T+qTB/0=
+			ZZuM7lOHGCI2IYlvZ3IzPP8uiS+TZmZsxpe/Sb6v7D0=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dr9vxRCAGmiRhx+Q9lwUp5zdv7V8qL9PaE7Y16ln134=
+			mfK6iwNt2YBNuDlUfZcT+019A53OjxmeUv+ruDr3z5w=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
