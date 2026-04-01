@@ -6,19 +6,19 @@
 	<dict>
 		<key>AddAccountCell.nib</key>
 		<data>
-		wQAqvuEpCGqfZG09216X5unCYIE=
+		zgLtdG2llcDt5sa5fMofN33IGyE=
 		</data>
 		<key>Assets.car</key>
 		<data>
-		ztytxVvAVzge0LOy+zkre2G4YUU=
+		UN6wx1lD+pvP+7Y7fXpix+9A9dg=
 		</data>
 		<key>BalanceErrorView.nib</key>
 		<data>
-		VDAHRnWuTafVSANgSz9yskq+A5M=
+		Kng3pinKcsvFDazjDuhudmf73co=
 		</data>
 		<key>BankAccountCell.nib</key>
 		<data>
-		z80ITf9ocFr7rMPednwDV0kcHAs=
+		UCdv5dcLaXzzeYlmbx6mXZ1SqLU=
 		</data>
 		<key>BottomSheetHeaderView.nib/objects-14.0+.nib</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>BottomSheetHeaderView.nib/runtime.nib</key>
 		<data>
-		mWmdwnBQBzeo0NCfRLGSJCo+YhY=
+		TOHy+EJKJhi1Yy6L/R48yM87BvY=
 		</data>
 		<key>BrandingFooterView.nib</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>DisputeCell.nib</key>
 		<data>
-		lEdoUe+J4LKiA/56xakJ4+fuiNE=
+		d3arbJesGGDTHoOqHvMfKeUQSPQ=
 		</data>
 		<key>Headers/PayUUPIBoltUIKit-Swift.h</key>
 		<data>
-		dnoG6Wpu1TTTAK772JAiSQAsH0A=
+		vcpLb76a/swWqsuA0nEHkmugC/g=
 		</data>
 		<key>Headers/PayUUPIBoltUIKit.h</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		PO3X2QmXexAEUSxth7mkKENoXGQ=
+		S2i2zyka4tPTrb9mcBjU/FKi714=
 		</data>
 		<key>Main.storyboardc/AlertVC.nib/objects-14.0+.nib</key>
 		<data>
@@ -98,15 +98,15 @@
 		</data>
 		<key>Main.storyboardc/glG-Pl-xyr-view-kkS-eo-qEF.nib/runtime.nib</key>
 		<data>
-		AQgnArE0/v8eX1PrUrwNf5H8el8=
+		jU0K4UEFOkvtf6Dj0y+zzS6+xPs=
 		</data>
 		<key>ManageAccountCell.nib/objects-14.0+.nib</key>
 		<data>
-		IGRcWPIBNlUzaGyI63JFcaezI3Y=
+		XRQqj5taoqbimREgYvYcuqZP80g=
 		</data>
 		<key>ManageAccountCell.nib/runtime.nib</key>
 		<data>
-		pqh8gCauq3CcOMmyTxpYNArQeAI=
+		KpILGQwmaWojn/sn2Nd0Uw0HrMM=
 		</data>
 		<key>Management.storyboardc/23N-Hb-U9p-view-ZTP-jN-g38.nib/objects-14.0+.nib</key>
 		<data>
@@ -142,11 +142,11 @@
 		</data>
 		<key>Management.storyboardc/GWl-BZ-QIu-view-G68-ic-bUd.nib/objects-14.0+.nib</key>
 		<data>
-		lzlZo6nsVM//KKyBLnAO7d7UyMk=
+		WBug11w1yjBsGeozdW3/w7CDpps=
 		</data>
 		<key>Management.storyboardc/GWl-BZ-QIu-view-G68-ic-bUd.nib/runtime.nib</key>
 		<data>
-		lzlZo6nsVM//KKyBLnAO7d7UyMk=
+		WBug11w1yjBsGeozdW3/w7CDpps=
 		</data>
 		<key>Management.storyboardc/Info.plist</key>
 		<data>
@@ -170,11 +170,11 @@
 		</data>
 		<key>Management.storyboardc/RE9-kn-MMI-view-GNf-PN-KeK.nib/objects-14.0+.nib</key>
 		<data>
-		hDqs3Te9Bsb6+F+/MJchZ5I1N44=
+		ydtItFYUCXjo5sq+2Upd7PWko4I=
 		</data>
 		<key>Management.storyboardc/RE9-kn-MMI-view-GNf-PN-KeK.nib/runtime.nib</key>
 		<data>
-		PWd/a7ZW4GeJJziO5GCt/OhTwxk=
+		Fo2ifBRHPWlJFJ2zLpgO0norZK0=
 		</data>
 		<key>Management.storyboardc/RaiseDisputeVC.nib/objects-14.0+.nib</key>
 		<data>
@@ -202,63 +202,63 @@
 		</data>
 		<key>Management.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib/objects-14.0+.nib</key>
 		<data>
-		TFSDunoHjmueLqUwO9BmG/QM9WY=
+		QziZtZ/gzPCk1OLuqTbF6cnAeWA=
 		</data>
 		<key>Management.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib/runtime.nib</key>
 		<data>
-		TFSDunoHjmueLqUwO9BmG/QM9WY=
+		QziZtZ/gzPCk1OLuqTbF6cnAeWA=
 		</data>
 		<key>Management.storyboardc/bAM-wM-00E-view-bl7-0k-6X8.nib/objects-14.0+.nib</key>
 		<data>
-		3DNUbVZx5npRvEemVto0f/keII0=
+		VwvlZ3iWqLLOaJPhSA1xuPNlP18=
 		</data>
 		<key>Management.storyboardc/bAM-wM-00E-view-bl7-0k-6X8.nib/runtime.nib</key>
 		<data>
-		J6/zNy7FXgx3aozv9GE5fQnLZB8=
+		FN8FAccO4QqVz1lDJOQtZAOmRPI=
 		</data>
 		<key>Management.storyboardc/g0i-NM-a5i-view-Zrd-Kr-sDW.nib/objects-14.0+.nib</key>
 		<data>
-		ha4Rtb906G8i47QaKtZ3dJ7kD5k=
+		QPCk8EUXN6aZ1kBv9dbrGq5WIQA=
 		</data>
 		<key>Management.storyboardc/g0i-NM-a5i-view-Zrd-Kr-sDW.nib/runtime.nib</key>
 		<data>
-		ha4Rtb906G8i47QaKtZ3dJ7kD5k=
+		QPCk8EUXN6aZ1kBv9dbrGq5WIQA=
 		</data>
 		<key>Management.storyboardc/hkx-i3-vfu-view-93b-oY-nMO.nib/objects-14.0+.nib</key>
 		<data>
-		cMBdcZIdeig16vrkpLnG9a9eOMI=
+		qoPVin7ckx76W0+CyWmVYSVNnZ4=
 		</data>
 		<key>Management.storyboardc/hkx-i3-vfu-view-93b-oY-nMO.nib/runtime.nib</key>
 		<data>
-		cMBdcZIdeig16vrkpLnG9a9eOMI=
+		qoPVin7ckx76W0+CyWmVYSVNnZ4=
 		</data>
 		<key>Management.storyboardc/vx9-s8-3lY-view-V8x-bx-en5.nib/objects-14.0+.nib</key>
 		<data>
-		XntM8ueADqfXfCPADb05BS/fAEE=
+		fBm8qPDByR4ciiNFK1IlSDssErA=
 		</data>
 		<key>Management.storyboardc/vx9-s8-3lY-view-V8x-bx-en5.nib/runtime.nib</key>
 		<data>
-		XntM8ueADqfXfCPADb05BS/fAEE=
+		fBm8qPDByR4ciiNFK1IlSDssErA=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		sJ+Gl5hM9y8YaE88wIbGcRwHKQc=
+		6Uwy4GivTOmsfOhIc7iH07eDssQ=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		ToaUPOITgA/K4ZuJAAyOKITfrHM=
+		tSOut/cgJfMQ2XFKAwix0QAhBrw=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		bkPksbRY29HHyYqrq9f1aCeUxLA=
+		UA61CND0vlDdE3rLUJJVl/osNj0=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		ToaUPOITgA/K4ZuJAAyOKITfrHM=
+		tSOut/cgJfMQ2XFKAwix0QAhBrw=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		wFroDKC91sj43vEhWy34s6wmn4E=
+		r/agiw+nawVrSbv9YpZhKAmUnKI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -274,11 +274,11 @@
 		</data>
 		<key>RegisterAndPayment.storyboardc/BjH-Ss-1nk-view-hG7-Ri-AON.nib/objects-14.0+.nib</key>
 		<data>
-		w29/SciEZK5DANH7KFC+IzOK5wQ=
+		C0YegoGnbUuTDg+GII6sdnYahe4=
 		</data>
 		<key>RegisterAndPayment.storyboardc/BjH-Ss-1nk-view-hG7-Ri-AON.nib/runtime.nib</key>
 		<data>
-		w29/SciEZK5DANH7KFC+IzOK5wQ=
+		C0YegoGnbUuTDg+GII6sdnYahe4=
 		</data>
 		<key>RegisterAndPayment.storyboardc/DeviceBindingVC.nib/objects-14.0+.nib</key>
 		<data>
@@ -342,19 +342,19 @@
 		</data>
 		<key>RegisterAndPayment.storyboardc/Yyd-mq-ZmA-view-VAi-eC-GAA.nib/objects-14.0+.nib</key>
 		<data>
-		Wg0iwqKFJAln1qw1HoWhFQZq5/M=
+		IKZb21bmiOl5OJ+Jy+A1UKGulfQ=
 		</data>
 		<key>RegisterAndPayment.storyboardc/Yyd-mq-ZmA-view-VAi-eC-GAA.nib/runtime.nib</key>
 		<data>
-		Wg0iwqKFJAln1qw1HoWhFQZq5/M=
+		IKZb21bmiOl5OJ+Jy+A1UKGulfQ=
 		</data>
 		<key>RegisterAndPayment.storyboardc/apc-7P-iG4-view-wzU-3z-wbH.nib/objects-14.0+.nib</key>
 		<data>
-		zGgateyu+AK4Ygr7GcRkMEE9bRc=
+		+M5BZ/J4KcBovL1O2lyxZwEfDtI=
 		</data>
 		<key>RegisterAndPayment.storyboardc/apc-7P-iG4-view-wzU-3z-wbH.nib/runtime.nib</key>
 		<data>
-		fbZWqR+PHtKmoNO2yVpYp+hfv48=
+		KMY8ph9QW+TAizbuXu8mgklIBN4=
 		</data>
 		<key>RegisterAndPayment.storyboardc/h3Q-Em-6CV-view-V6R-Aw-5bt.nib/objects-14.0+.nib</key>
 		<data>
@@ -366,11 +366,11 @@
 		</data>
 		<key>RegisterAndPayment.storyboardc/lpa-IT-gq6-view-e2f-rO-zjr.nib/objects-14.0+.nib</key>
 		<data>
-		nQpTgUdbVxS8Og7YZYQ9mx8dEzI=
+		aeGIauzd0Uui4SZDpOf6YHn/+qk=
 		</data>
 		<key>RegisterAndPayment.storyboardc/lpa-IT-gq6-view-e2f-rO-zjr.nib/runtime.nib</key>
 		<data>
-		nQpTgUdbVxS8Og7YZYQ9mx8dEzI=
+		aeGIauzd0Uui4SZDpOf6YHn/+qk=
 		</data>
 		<key>RegisterAndPayment.storyboardc/n2u-x0-k4J-view-tpH-a0-VXl.nib/objects-14.0+.nib</key>
 		<data>
@@ -382,19 +382,19 @@
 		</data>
 		<key>RegisterAndPayment.storyboardc/xhg-Pf-bK2-view-lBm-v5-T4w.nib/objects-14.0+.nib</key>
 		<data>
-		EF5yQSQjJTxfGOKIlxptbb799qc=
+		ig7Dpfmum3nugocvoxmRg+dQA0I=
 		</data>
 		<key>RegisterAndPayment.storyboardc/xhg-Pf-bK2-view-lBm-v5-T4w.nib/runtime.nib</key>
 		<data>
-		EF5yQSQjJTxfGOKIlxptbb799qc=
+		ig7Dpfmum3nugocvoxmRg+dQA0I=
 		</data>
 		<key>SelectBankTableViewCell.nib</key>
 		<data>
-		PlQpdHQe2m3m7hephS2QlxV8Plo=
+		Vcyi2RvXhMsmO7OJnESa6w/dZ1k=
 		</data>
 		<key>TransactionHistoryCell.nib</key>
 		<data>
-		wCfRrZgxpRnBUcxdvLmWFnKL4fI=
+		tO8TjrL33omCXYH0jUn3ofouEH4=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -403,28 +403,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nAuQzW7yBjJPEJZcR6/w/4zyUStGj6swZxAmpiRZwSQ=
+			NbZG5YHnCw+wiNWAHnQYENr1kJjdQl9C2kE1jLGvnjM=
 			</data>
 		</dict>
 		<key>Assets.car</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JbnvlgkrhViW5IJPfrcd9+G+5b9z0q8E7A7W4Bj6e/8=
+			Ld3ShNfYC7u25HLFBLV8peZK8V7G1I4+U8y/gUutyXU=
 			</data>
 		</dict>
 		<key>BalanceErrorView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			46OcWvqjTtM0EA9co6PWsxYy2Itdr/wE37lXePoB84o=
+			3fzfaiC45rDqFZaHZKZ07EfuotHyjmHhx3pyfF2JiLE=
 			</data>
 		</dict>
 		<key>BankAccountCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			h1nvMOxPc3qLE93dowwIBFQhMJZTn0a3B4H0akTIqiw=
+			FWUK/NnWamXtk8HezO/oX5LKvpxjf0bWuHhil5BeoM8=
 			</data>
 		</dict>
 		<key>BottomSheetHeaderView.nib/objects-14.0+.nib</key>
@@ -438,7 +438,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wvPkDST+XAQ5MfMsCML5dxA8/61uUmx4sSY+dusjDZ8=
+			dK5I+rF+SBOKqKYWsTsdEWcWWakaCHFIXbaZxEauiVk=
 			</data>
 		</dict>
 		<key>BrandingFooterView.nib</key>
@@ -452,14 +452,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GeGQvarB0KOhtWXqBAtvXn5VsX2QHpI+Xck3Mtt/aTs=
+			9CG8495VORxiCGXu/SGMPFVOCWmyvMxOcUFcbcG1N9o=
 			</data>
 		</dict>
 		<key>Headers/PayUUPIBoltUIKit-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UN7VAwnvETQUFNc2S6a09NScvmJTLiW6DWZAD1YO5Qk=
+			mTfTA5oQuPysAWveacWYt/DPRAtoO6ZM06wbnbrXCVs=
 			</data>
 		</dict>
 		<key>Headers/PayUUPIBoltUIKit.h</key>
@@ -557,21 +557,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			x56y7ACUZygjQkdl7s9p2YDfmI2gRnBqPcHgkGvojYY=
+			O7TSg1iHZJVvCq0fCyKiLV2FpOthR5+Hc5K7OFh2VdM=
 			</data>
 		</dict>
 		<key>ManageAccountCell.nib/objects-14.0+.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gFp/7OQzOIuE7ZW88FWukkbj47PqJ4U8jx1FFTmtFSM=
+			qBjKRrac/xvIcPdrXQLvrsNyILjxvnVGE5kaWrMydSk=
 			</data>
 		</dict>
 		<key>ManageAccountCell.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HEVbd7a7yFU3ocgX9n+5yElNCslbvuo5Y9IJCLggokQ=
+			20FGM8HhqRZHAFUtEQqv7GJbRfESNVa0NypoWoJvr9w=
 			</data>
 		</dict>
 		<key>Management.storyboardc/23N-Hb-U9p-view-ZTP-jN-g38.nib/objects-14.0+.nib</key>
@@ -634,14 +634,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VhtnIueTt3a3FNV4iIyHDVHgJ1Ma66fNhwrX6Q1q6/g=
+			bccz4yjwW2fgluDtSC4TAnzIGAMYjqT3ds2JR/samgA=
 			</data>
 		</dict>
 		<key>Management.storyboardc/GWl-BZ-QIu-view-G68-ic-bUd.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VhtnIueTt3a3FNV4iIyHDVHgJ1Ma66fNhwrX6Q1q6/g=
+			bccz4yjwW2fgluDtSC4TAnzIGAMYjqT3ds2JR/samgA=
 			</data>
 		</dict>
 		<key>Management.storyboardc/Info.plist</key>
@@ -683,14 +683,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GtOdWXeFtIGm1/oFk1stjj4dQDohP3/UYxVNNNeeTnM=
+			gc8nDqnjOX5axCp+ZsOS3zPFNAaYpt09ygxrtVDco/A=
 			</data>
 		</dict>
 		<key>Management.storyboardc/RE9-kn-MMI-view-GNf-PN-KeK.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			z4zBhfmgOU547ysn807Tnsf9QhLCkyO+Y/si3kiK4OI=
+			SXnMRXH15xFKNfSf+E04qnec2qAWFD/85gT5/TEX8O0=
 			</data>
 		</dict>
 		<key>Management.storyboardc/RaiseDisputeVC.nib/objects-14.0+.nib</key>
@@ -739,105 +739,105 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wm/ceN46nyZcDOT6NtF7MZmeUXbbtEtsrLDTqHn8MNw=
+			2waQoavL6wfyNRzQHnxRIWvFCIZ70UL6yBOxDvhCwyo=
 			</data>
 		</dict>
 		<key>Management.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wm/ceN46nyZcDOT6NtF7MZmeUXbbtEtsrLDTqHn8MNw=
+			2waQoavL6wfyNRzQHnxRIWvFCIZ70UL6yBOxDvhCwyo=
 			</data>
 		</dict>
 		<key>Management.storyboardc/bAM-wM-00E-view-bl7-0k-6X8.nib/objects-14.0+.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dm0P9WJ93IR/OG8konPlSkenuADWYOX3LKj47mqWUPk=
+			2ZK8+Y5zIeEhhtWiDXUjIS26n+384RS91r8kT627Ujs=
 			</data>
 		</dict>
 		<key>Management.storyboardc/bAM-wM-00E-view-bl7-0k-6X8.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LofTx2yo9hnnx6GG3W/6DDLepziq0MWPExhBCtA2QGo=
+			jPf2Xk9qxY9iBIOxp5jXvJSz0Cso1DlRVgldyh5XUXw=
 			</data>
 		</dict>
 		<key>Management.storyboardc/g0i-NM-a5i-view-Zrd-Kr-sDW.nib/objects-14.0+.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FGqGRUU5GXRJaxkSHkY+GGTnbGoT+VSUgKU3+WaUygc=
+			SCdxAEMoJdcGNuFVS9qOl6rNU60iMvCINH6GiNJ6kd0=
 			</data>
 		</dict>
 		<key>Management.storyboardc/g0i-NM-a5i-view-Zrd-Kr-sDW.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FGqGRUU5GXRJaxkSHkY+GGTnbGoT+VSUgKU3+WaUygc=
+			SCdxAEMoJdcGNuFVS9qOl6rNU60iMvCINH6GiNJ6kd0=
 			</data>
 		</dict>
 		<key>Management.storyboardc/hkx-i3-vfu-view-93b-oY-nMO.nib/objects-14.0+.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LKmawVInsrBGgbeBeaL/6BT3sJ7NqsmtrFFvDJQE2BU=
+			OZnnE237cc2f3+gZKAMi0gj3gA01wYj9kxbveiGYkeY=
 			</data>
 		</dict>
 		<key>Management.storyboardc/hkx-i3-vfu-view-93b-oY-nMO.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LKmawVInsrBGgbeBeaL/6BT3sJ7NqsmtrFFvDJQE2BU=
+			OZnnE237cc2f3+gZKAMi0gj3gA01wYj9kxbveiGYkeY=
 			</data>
 		</dict>
 		<key>Management.storyboardc/vx9-s8-3lY-view-V8x-bx-en5.nib/objects-14.0+.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pkE2O5XWah5dhZj40eTfzVMKrf3w8lLMETQexO7VcF8=
+			sNBuwKFWjiY911vmkYhWFRARGCr5g9Y0GhqTnBYVSXQ=
 			</data>
 		</dict>
 		<key>Management.storyboardc/vx9-s8-3lY-view-V8x-bx-en5.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pkE2O5XWah5dhZj40eTfzVMKrf3w8lLMETQexO7VcF8=
+			sNBuwKFWjiY911vmkYhWFRARGCr5g9Y0GhqTnBYVSXQ=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KgI+Vb1lJet2nZtqWHfoNFOuLlSYoQVjaxUOQfr8sVs=
+			tcIItF4DAwi37i3+mDFDwlD6PC0J013j1ZfFZj61QMY=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SFCvvM20CZZkd3wYVgehAdeAFqg0g3s9mdwmuXL64Rw=
+			9+mWZFW+Nscvq6OvoXVEn5jZKDH2ORmVYkgfsVOfg+k=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MxY0f0mnjrB3tX9DPbxnT4broQPdazjr3Px7CDVx4x4=
+			faayEeU+kI/ObA0gQN3rcDTlW0ZbR7u/ubcYmd+IKDc=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SFCvvM20CZZkd3wYVgehAdeAFqg0g3s9mdwmuXL64Rw=
+			9+mWZFW+Nscvq6OvoXVEn5jZKDH2ORmVYkgfsVOfg+k=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6BdaUSn5orlEizLNCGFdOQDLFLESzxYvSXYnI2A0HCM=
+			V1Yrm86+Z0xGQWZ6d6I5fH46k4vzlz6ZPgFdSbD891U=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -865,14 +865,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rOlYOFYgF5TTvl5j/ugpf+MXOPcX72olZnnUnzxS8Dk=
+			hhMitIQRB6viNiZGUqtoE5WuPKtddmfGtOkvl3pPREs=
 			</data>
 		</dict>
 		<key>RegisterAndPayment.storyboardc/BjH-Ss-1nk-view-hG7-Ri-AON.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rOlYOFYgF5TTvl5j/ugpf+MXOPcX72olZnnUnzxS8Dk=
+			hhMitIQRB6viNiZGUqtoE5WuPKtddmfGtOkvl3pPREs=
 			</data>
 		</dict>
 		<key>RegisterAndPayment.storyboardc/DeviceBindingVC.nib/objects-14.0+.nib</key>
@@ -984,28 +984,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5slX+oU2YuOLRfeA8ekfz9IkBPpaNCvbzRb9Sdz28Q8=
+			4xG9T+6nj+xs0vpG4b4ZopJgo4bf4rzeI2fwgqUpjmc=
 			</data>
 		</dict>
 		<key>RegisterAndPayment.storyboardc/Yyd-mq-ZmA-view-VAi-eC-GAA.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5slX+oU2YuOLRfeA8ekfz9IkBPpaNCvbzRb9Sdz28Q8=
+			4xG9T+6nj+xs0vpG4b4ZopJgo4bf4rzeI2fwgqUpjmc=
 			</data>
 		</dict>
 		<key>RegisterAndPayment.storyboardc/apc-7P-iG4-view-wzU-3z-wbH.nib/objects-14.0+.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H7T12WoD+2bV+9Oc15XaCAJaA49YoKzt8Cw2sU71b3g=
+			LrgASbIRh6+N2fIG+7JzKNpF3Mc+reHDMbVq7d1eDok=
 			</data>
 		</dict>
 		<key>RegisterAndPayment.storyboardc/apc-7P-iG4-view-wzU-3z-wbH.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			S0eftGStQZe5ErcBVUExZyUZNecYeYv9fN1N4gOYYGE=
+			altpQH7f8F0x7kFyX9DXZY4Vkt/Oh3NUmRuYLs9bDBA=
 			</data>
 		</dict>
 		<key>RegisterAndPayment.storyboardc/h3Q-Em-6CV-view-V6R-Aw-5bt.nib/objects-14.0+.nib</key>
@@ -1026,14 +1026,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			weCbPqUDIz2J6yr0tOlsyHJPpwI6e5gwcqz5ZtZX5aY=
+			BANKWLom1VuTbL2q7G9ZY+KOG9xteT57gEk60DLTnsA=
 			</data>
 		</dict>
 		<key>RegisterAndPayment.storyboardc/lpa-IT-gq6-view-e2f-rO-zjr.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			weCbPqUDIz2J6yr0tOlsyHJPpwI6e5gwcqz5ZtZX5aY=
+			BANKWLom1VuTbL2q7G9ZY+KOG9xteT57gEk60DLTnsA=
 			</data>
 		</dict>
 		<key>RegisterAndPayment.storyboardc/n2u-x0-k4J-view-tpH-a0-VXl.nib/objects-14.0+.nib</key>
@@ -1054,28 +1054,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zQBlyGKzyMsxpyzG2FJmNFKqVwNcNg3B6CkafjIykYU=
+			oRztDwNrxmCDJz8LetRV2AuMsIGcMUAMHeKLkTzYRRY=
 			</data>
 		</dict>
 		<key>RegisterAndPayment.storyboardc/xhg-Pf-bK2-view-lBm-v5-T4w.nib/runtime.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zQBlyGKzyMsxpyzG2FJmNFKqVwNcNg3B6CkafjIykYU=
+			oRztDwNrxmCDJz8LetRV2AuMsIGcMUAMHeKLkTzYRRY=
 			</data>
 		</dict>
 		<key>SelectBankTableViewCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VQ0Vm9JjixTTrbT0lrvLMdvfBY5psaxJynNeQC97itg=
+			dyzGRHfwxiEX61scllW10JIQ2F4gUgim4Ym4M312czY=
 			</data>
 		</dict>
 		<key>TransactionHistoryCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JaTFsu82x1x4ZjScaYJ48GLmdeqoNGNWcnX8uZg/STE=
+			9AbslM7IpC20FEqyVx7vW1euyDMrbc+iTJUmFzzF4fE=
 			</data>
 		</dict>
 	</dict>

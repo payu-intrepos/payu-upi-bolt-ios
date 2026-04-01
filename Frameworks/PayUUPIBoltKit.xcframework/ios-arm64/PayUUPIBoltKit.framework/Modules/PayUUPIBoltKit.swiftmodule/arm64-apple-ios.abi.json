@@ -8866,6 +8866,20 @@
           },
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -11616,52 +11630,66 @@
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 755,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 784,
+      "offset": 822,
       "length": 66,
       "value": "\"5CCA90F2BF966BC9D02EC3F4FF31C8D11EEAA8E52CDBC488416F2C8DDEF66788\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 943,
+      "offset": 981,
       "length": 6,
       "value": "\"pgId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 1224,
+      "offset": 1278,
       "length": 9,
       "value": "\"default\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 1256,
+      "offset": 1310,
       "length": 8,
       "value": "\"IINAPP\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 1284,
+      "offset": 1338,
       "length": 5,
       "value": "\"UPI\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 1458,
+      "offset": 1512,
       "length": 13,
       "value": "\"merchChanId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 1512,
+      "offset": 1566,
       "length": 9,
       "value": "\"merchId\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/InternalConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 658,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Event Handler\/EventData.swift",
@@ -12170,7 +12198,7 @@
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Implementaiton\/CORE\/Implementation\/CoreUPIBoltImplementation.swift",
       "kind": "StringLiteral",
-      "offset": 4515,
+      "offset": 4623,
       "length": 4,
       "value": "\"DA\""
     },

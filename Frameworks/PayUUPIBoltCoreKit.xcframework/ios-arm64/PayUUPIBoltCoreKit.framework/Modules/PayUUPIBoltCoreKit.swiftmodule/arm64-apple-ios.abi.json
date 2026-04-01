@@ -149,12 +149,18 @@
           {
             "kind": "Function",
             "name": "fetchBankList",
-            "printedName": "fetchBankList(callback:)",
+            "printedName": "fetchBankList(isCCTxnEnabled:callback:)",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "Void",
                 "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
               },
               {
                 "kind": "TypeFunc",
@@ -176,10 +182,10 @@
               }
             ],
             "declKind": "Func",
-            "usr": "c:@M@PayUUPIBoltCoreKit@objc(cs)PayUUPIBoltCoreInterface(im)fetchBankListWithCallback:",
-            "mangledName": "$s18PayUUPIBoltCoreKit0abC9InterfaceC13fetchBankList8callbackyy0ab4BaseD00aB8ResponseCc_tF",
+            "usr": "c:@M@PayUUPIBoltCoreKit@objc(cs)PayUUPIBoltCoreInterface(im)fetchBankListWithIsCCTxnEnabled:callback:",
+            "mangledName": "$s18PayUUPIBoltCoreKit0abC9InterfaceC13fetchBankList14isCCTxnEnabled8callbackySb_y0ab4BaseD00aB8ResponseCctF",
             "moduleName": "PayUUPIBoltCoreKit",
-            "objc_name": "fetchBankListWithCallback:",
+            "objc_name": "fetchBankListWithIsCCTxnEnabled:callback:",
             "declAttributes": [
               "AccessControl",
               "ObjC"
@@ -363,12 +369,18 @@
           {
             "kind": "Function",
             "name": "fetchLinkedAccounts",
-            "printedName": "fetchLinkedAccounts(callback:)",
+            "printedName": "fetchLinkedAccounts(isCCTxnEnabled:callback:)",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "Void",
                 "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
               },
               {
                 "kind": "TypeFunc",
@@ -390,10 +402,10 @@
               }
             ],
             "declKind": "Func",
-            "usr": "c:@M@PayUUPIBoltCoreKit@objc(cs)PayUUPIBoltCoreInterface(im)fetchLinkedAccountsWithCallback:",
-            "mangledName": "$s18PayUUPIBoltCoreKit0abC9InterfaceC19fetchLinkedAccounts8callbackyy0ab4BaseD00aB8ResponseCc_tF",
+            "usr": "c:@M@PayUUPIBoltCoreKit@objc(cs)PayUUPIBoltCoreInterface(im)fetchLinkedAccountsWithIsCCTxnEnabled:callback:",
+            "mangledName": "$s18PayUUPIBoltCoreKit0abC9InterfaceC19fetchLinkedAccounts14isCCTxnEnabled8callbackySb_y0ab4BaseD00aB8ResponseCctF",
             "moduleName": "PayUUPIBoltCoreKit",
-            "objc_name": "fetchLinkedAccountsWithCallback:",
+            "objc_name": "fetchLinkedAccountsWithIsCCTxnEnabled:callback:",
             "declAttributes": [
               "AccessControl",
               "ObjC"
