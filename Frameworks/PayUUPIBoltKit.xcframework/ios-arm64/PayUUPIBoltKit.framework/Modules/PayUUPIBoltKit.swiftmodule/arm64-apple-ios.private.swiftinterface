@@ -79,6 +79,9 @@ import _SwiftConcurrencyShims
     @objc public static let initiationMode: Swift.String
     @objc public static let additionalParam: Swift.String
     @objc public static let purpose: Swift.String
+    @objc public static let beneficiaryDetails: Swift.String
+    @objc public static let accountNumber: Swift.String
+    @objc public static let ifsc: Swift.String
     @_hasMissingDesignatedInitializers @objcMembers public class AdditionalParam {
       @objc public static let udf1: Swift.String
       @objc public static let udf2: Swift.String
@@ -179,7 +182,7 @@ extension UIKit.UIDevice {
   @objc public func getRegisteredMobile(pg: Swift.String) -> Swift.String?
   @objc public func fetchBankList(callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func fetchAccountsWithIIn(iin: Swift.String, bankName: Swift.String, bankCode: Swift.String?, bankId: Swift.String?, vpa: Swift.String?, requestType: Swift.String?, isCCTxnEnabled: Swift.Bool, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
-  @objc public func fetchLinkedAccounts(callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
+  @objc public func fetchLinkedAccounts(beneficiaryDetails: [PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams]? = nil, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func checkBalance(parentVC: UIKit.UIViewController, accountDetail: PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func checkVPA(vpa: Swift.String, requestType: Swift.String, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func setVPA(accountDetail: PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
@@ -201,6 +204,7 @@ extension UIKit.UIDevice {
   @objc public func deleteVPA(vpa: Swift.String, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func fetchRegisteredVPAList(callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func clearCache(pg: Swift.String)
+  @objc public func filterTPVAccounts(beneficiaryDetails: [PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams]?, accountDetails: [PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail]) -> [PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail]
   @objc override dynamic public init()
   @objc deinit
 }

@@ -13429,8 +13429,8 @@
         "children": [
           {
             "kind": "Var",
-            "name": "crdLength",
-            "printedName": "crdLength",
+            "name": "credentialLength",
+            "printedName": "credentialLength",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -13448,8 +13448,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)crdLength",
-            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC9crdLengthSSSgvp",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)credentialLength",
+            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC16credentialLengthSSSgvp",
             "moduleName": "PayUUPIBoltBaseKit",
             "declAttributes": [
               "HasInitialValue",
@@ -13480,8 +13480,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)crdLength",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC9crdLengthSSSgvg",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)credentialLength",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC16credentialLengthSSSgvg",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -13515,8 +13515,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setCrdLength:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC9crdLengthSSSgvs",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setCredentialLength:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC16credentialLengthSSSgvs",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -13536,8 +13536,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC9crdLengthSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC9crdLengthSSSgvM",
+                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC16credentialLengthSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC16credentialLengthSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -13546,8 +13546,8 @@
           },
           {
             "kind": "Var",
-            "name": "accountType",
-            "printedName": "accountType",
+            "name": "credentialType",
+            "printedName": "credentialType",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -13565,8 +13565,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)accountType",
-            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11accountTypeSSSgvp",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)credentialType",
+            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC14credentialTypeSSSgvp",
             "moduleName": "PayUUPIBoltBaseKit",
             "declAttributes": [
               "HasInitialValue",
@@ -13597,8 +13597,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)accountType",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11accountTypeSSSgvg",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)credentialType",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC14credentialTypeSSSgvg",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -13632,8 +13632,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setAccountType:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11accountTypeSSSgvs",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setCredentialType:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC14credentialTypeSSSgvs",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -13653,8 +13653,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11accountTypeSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11accountTypeSSSgvM",
+                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC14credentialTypeSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC14credentialTypeSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -13663,8 +13663,8 @@
           },
           {
             "kind": "Var",
-            "name": "atmdLength",
-            "printedName": "atmdLength",
+            "name": "atmPinLength",
+            "printedName": "atmPinLength",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -13682,8 +13682,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)atmdLength",
-            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC10atmdLengthSSSgvp",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)atmPinLength",
+            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC12atmPinLengthSSSgvp",
             "moduleName": "PayUUPIBoltBaseKit",
             "declAttributes": [
               "HasInitialValue",
@@ -13714,8 +13714,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)atmdLength",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC10atmdLengthSSSgvg",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)atmPinLength",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC12atmPinLengthSSSgvg",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -13749,8 +13749,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setAtmdLength:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC10atmdLengthSSSgvs",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setAtmPinLength:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC12atmPinLengthSSSgvs",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -13770,8 +13770,359 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC10atmdLengthSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC10atmdLengthSSSgvM",
+                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC12atmPinLengthSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC12atmPinLengthSSSgvM",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "atmDataType",
+            "printedName": "atmDataType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)atmDataType",
+            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11atmDataTypeSSSgvp",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)atmDataType",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11atmDataTypeSSSgvg",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setAtmDataType:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11atmDataTypeSSSgvs",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11atmDataTypeSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11atmDataTypeSSSgvM",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "otpLength",
+            "printedName": "otpLength",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)otpLength",
+            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC9otpLengthSSSgvp",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)otpLength",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC9otpLengthSSSgvg",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setOtpLength:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC9otpLengthSSSgvs",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC9otpLengthSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC9otpLengthSSSgvM",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "otpDataType",
+            "printedName": "otpDataType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)otpDataType",
+            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11otpDataTypeSSSgvp",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)otpDataType",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11otpDataTypeSSSgvg",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setOtpDataType:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11otpDataTypeSSSgvs",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11otpDataTypeSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11otpDataTypeSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -13897,6 +14248,123 @@
           },
           {
             "kind": "Var",
+            "name": "accountType",
+            "printedName": "accountType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)accountType",
+            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11accountTypeSSSgvp",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)accountType",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11accountTypeSSSgvg",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setAccountType:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11accountTypeSSSgvs",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11accountTypeSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC11accountTypeSSSgvM",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "preferredFlag",
             "printedName": "preferredFlag",
             "children": [
@@ -14006,123 +14474,6 @@
                 "declKind": "Accessor",
                 "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC13preferredFlagSSSgvM",
                 "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC13preferredFlagSSSgvM",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "otpdLength",
-            "printedName": "otpdLength",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)otpdLength",
-            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC10otpdLengthSSSgvp",
-            "moduleName": "PayUUPIBoltBaseKit",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl",
-              "ObjC"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)otpdLength",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC10otpdLengthSSSgvg",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setOtpdLength:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC10otpdLengthSSSgvs",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC10otpdLengthSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC10otpdLengthSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -15136,123 +15487,6 @@
           },
           {
             "kind": "Var",
-            "name": "crdType",
-            "printedName": "crdType",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(py)crdType",
-            "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC7crdTypeSSSgvp",
-            "moduleName": "PayUUPIBoltBaseKit",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl",
-              "ObjC"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)crdType",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC7crdTypeSSSgvg",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIUserProfileAccountDetail(im)setCrdType:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC7crdTypeSSSgvs",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC7crdTypeSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0A28UUPIUserProfileAccountDetailC7crdTypeSSSgvM",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
             "name": "formatType",
             "printedName": "formatType",
             "children": [
@@ -15810,6 +16044,450 @@
         ],
         "superclassUsr": "c:objc(cs)NSObject",
         "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "PayUUPIBoltBaseKit",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PayUUPIBoltBeneficiaryParams",
+        "printedName": "PayUUPIBoltBeneficiaryParams",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "accountNumber",
+            "printedName": "accountNumber",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams(py)accountNumber",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC13accountNumberSSvp",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams(im)accountNumber",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC13accountNumberSSvg",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams(im)setAccountNumber:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC13accountNumberSSvs",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC13accountNumberSSvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC13accountNumberSSvM",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ifsc",
+            "printedName": "ifsc",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams(py)ifsc",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC4ifscSSvp",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams(im)ifsc",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC4ifscSSvg",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams(im)setIfsc:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC4ifscSSvs",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC4ifscSSvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC4ifscSSvM",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(accountNumber:ifsc:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltBeneficiaryParams",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams(im)initWithAccountNumber:ifsc:",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC13accountNumber4ifscACSS_SStcfc",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "objc_name": "initWithAccountNumber:ifsc:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "copy",
+            "printedName": "copy(with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "Any"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "ObjectiveC.NSZone?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSZone",
+                    "printedName": "ObjectiveC.NSZone",
+                    "usr": "s:10ObjectiveC6NSZoneV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams(im)copyWithZone:",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC4copy4withyp10ObjectiveC6NSZoneVSg_tF",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "objc_name": "copyWithZone:",
+            "declAttributes": [
+              "ObjC",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltBeneficiaryParams",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams(im)init",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsCACycfc",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltBeneficiaryParams",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC4fromACs7Decoder_p_tKcfc",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "implicit": true,
+            "declAttributes": [
+              "Required"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC6encode2toys7Encoder_p_tKF",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams",
+        "mangledName": "$s18PayUUPIBoltBaseKit0aB17BeneficiaryParamsC",
+        "moduleName": "PayUUPIBoltBaseKit",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
         "superclassNames": [
           "ObjectiveC.NSObject"
         ],
@@ -23777,6 +24455,147 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "beneficiaryDetails",
+            "printedName": "beneficiaryDetails",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUUPIBoltBeneficiaryParams",
+                        "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams",
+                        "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltPaymentParams(py)beneficiaryDetails",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB13PaymentParamsC18beneficiaryDetailsSayAA0ab11BeneficiaryF0CGSgvp",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "PayUUPIBoltBeneficiaryParams",
+                            "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams",
+                            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltPaymentParams(im)beneficiaryDetails",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13PaymentParamsC18beneficiaryDetailsSayAA0ab11BeneficiaryF0CGSgvg",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "PayUUPIBoltBeneficiaryParams",
+                            "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams",
+                            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBeneficiaryParams"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltPaymentParams(im)setBeneficiaryDetails:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13PaymentParamsC18beneficiaryDetailsSayAA0ab11BeneficiaryF0CGSgvs",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18PayUUPIBoltBaseKit0aB13PaymentParamsC18beneficiaryDetailsSayAA0ab11BeneficiaryF0CGSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13PaymentParamsC18beneficiaryDetailsSayAA0ab11BeneficiaryF0CGSgvM",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(txnId:amount:productInfo:firstName:surl:furl:)",
@@ -23837,6 +24656,63 @@
             "init_kind": "Designated"
           },
           {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltPaymentParams",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltPaymentParams",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltPaymentParams"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:18PayUUPIBoltBaseKit0aB13PaymentParamsC4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB13PaymentParamsC4fromACs7Decoder_p_tKcfc",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "Required",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18PayUUPIBoltBaseKit0aB13PaymentParamsC6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB13PaymentParamsC6encode2toys7Encoder_p_tKF",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
             "kind": "Function",
             "name": "copy",
             "printedName": "copy(with:)",
@@ -23869,7 +24745,8 @@
             "objc_name": "copyWithZone:",
             "declAttributes": [
               "ObjC",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -23913,6 +24790,20 @@
           "ObjectiveC.NSObject"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
           {
             "kind": "Conformance",
             "name": "Copyable",
@@ -24710,6 +25601,60 @@
               "Override"
             ],
             "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltUserDefines",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltUserDefines",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltUserDefines"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:18PayUUPIBoltBaseKit0aB11UserDefinesC4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB11UserDefinesC4fromACs7Decoder_p_tKcfc",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "implicit": true,
+            "declAttributes": [
+              "Required"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18PayUUPIBoltBaseKit0aB11UserDefinesC6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB11UserDefinesC6encode2toys7Encoder_p_tKF",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
@@ -24727,6 +25672,20 @@
           "ObjectiveC.NSObject"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
           {
             "kind": "Conformance",
             "name": "Copyable",
@@ -31695,6 +32654,123 @@
           },
           {
             "kind": "Var",
+            "name": "fullAccountNo",
+            "printedName": "fullAccountNo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)fullAccountNo",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC04fullE2NoSSSgvp",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)fullAccountNo",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC04fullE2NoSSSgvg",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setFullAccountNo:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC04fullE2NoSSSgvs",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC04fullE2NoSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC04fullE2NoSSSgvM",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "accountNo",
             "printedName": "accountNo",
             "children": [
@@ -32389,240 +33465,6 @@
                 "declKind": "Accessor",
                 "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC8bankCodeSSSgvM",
                 "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC8bankCodeSSSgvM",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "credentialType",
-            "printedName": "credentialType",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)credentialType",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC14credentialTypeSSSgvp",
-            "moduleName": "PayUUPIBoltBaseKit",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl",
-              "ObjC"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)credentialType",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC14credentialTypeSSSgvg",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setCredentialType:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC14credentialTypeSSSgvs",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC14credentialTypeSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC14credentialTypeSSSgvM",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "credentialLength",
-            "printedName": "credentialLength",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)credentialLength",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC16credentialLengthSSSgvp",
-            "moduleName": "PayUUPIBoltBaseKit",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl",
-              "ObjC"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)credentialLength",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC16credentialLengthSSSgvg",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setCredentialLength:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC16credentialLengthSSSgvs",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC16credentialLengthSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC16credentialLengthSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -33450,8 +34292,8 @@
           },
           {
             "kind": "Var",
-            "name": "atmdLength",
-            "printedName": "atmdLength",
+            "name": "atmPinLength",
+            "printedName": "atmPinLength",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -33469,8 +34311,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)atmdLength",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC10atmdLengthSSSgvp",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)atmPinLength",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC12atmPinLengthSSSgvp",
             "moduleName": "PayUUPIBoltBaseKit",
             "declAttributes": [
               "HasInitialValue",
@@ -33501,8 +34343,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)atmdLength",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC10atmdLengthSSSgvg",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)atmPinLength",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC12atmPinLengthSSSgvg",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -33536,8 +34378,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setAtmdLength:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC10atmdLengthSSSgvs",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setAtmPinLength:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC12atmPinLengthSSSgvs",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -33557,8 +34399,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC10atmdLengthSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC10atmdLengthSSSgvM",
+                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC12atmPinLengthSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC12atmPinLengthSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -33567,8 +34409,8 @@
           },
           {
             "kind": "Var",
-            "name": "otpdLength",
-            "printedName": "otpdLength",
+            "name": "otpLength",
+            "printedName": "otpLength",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -33586,8 +34428,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)otpdLength",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC10otpdLengthSSSgvp",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)otpLength",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC9otpLengthSSSgvp",
             "moduleName": "PayUUPIBoltBaseKit",
             "declAttributes": [
               "HasInitialValue",
@@ -33618,8 +34460,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)otpdLength",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC10otpdLengthSSSgvg",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)otpLength",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC9otpLengthSSSgvg",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -33653,8 +34495,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setOtpdLength:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC10otpdLengthSSSgvs",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setOtpLength:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC9otpLengthSSSgvs",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -33674,8 +34516,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC10otpdLengthSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC10otpdLengthSSSgvM",
+                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC9otpLengthSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC9otpLengthSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -33684,8 +34526,8 @@
           },
           {
             "kind": "Var",
-            "name": "dLength",
-            "printedName": "dLength",
+            "name": "credentialLength",
+            "printedName": "credentialLength",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -33703,8 +34545,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)dLength",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC7dLengthSSSgvp",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)credentialLength",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC16credentialLengthSSSgvp",
             "moduleName": "PayUUPIBoltBaseKit",
             "declAttributes": [
               "HasInitialValue",
@@ -33735,8 +34577,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)dLength",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC7dLengthSSSgvg",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)credentialLength",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC16credentialLengthSSSgvg",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -33770,8 +34612,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setDLength:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC7dLengthSSSgvs",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setCredentialLength:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC16credentialLengthSSSgvs",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -33791,8 +34633,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC7dLengthSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC7dLengthSSSgvM",
+                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC16credentialLengthSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC16credentialLengthSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -33801,8 +34643,8 @@
           },
           {
             "kind": "Var",
-            "name": "atmdType",
-            "printedName": "atmdType",
+            "name": "credentialType",
+            "printedName": "credentialType",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -33820,8 +34662,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)atmdType",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC8atmdTypeSSSgvp",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)credentialType",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC14credentialTypeSSSgvp",
             "moduleName": "PayUUPIBoltBaseKit",
             "declAttributes": [
               "HasInitialValue",
@@ -33852,8 +34694,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)atmdType",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC8atmdTypeSSSgvg",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)credentialType",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC14credentialTypeSSSgvg",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -33887,8 +34729,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setAtmdType:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC8atmdTypeSSSgvs",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setCredentialType:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC14credentialTypeSSSgvs",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -33908,8 +34750,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC8atmdTypeSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC8atmdTypeSSSgvM",
+                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC14credentialTypeSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC14credentialTypeSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -33918,8 +34760,8 @@
           },
           {
             "kind": "Var",
-            "name": "otpdType",
-            "printedName": "otpdType",
+            "name": "atmCredentialType",
+            "printedName": "atmCredentialType",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -33937,8 +34779,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)otpdType",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC8otpdTypeSSSgvp",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)atmCredentialType",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC17atmCredentialTypeSSSgvp",
             "moduleName": "PayUUPIBoltBaseKit",
             "declAttributes": [
               "HasInitialValue",
@@ -33969,8 +34811,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)otpdType",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC8otpdTypeSSSgvg",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)atmCredentialType",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC17atmCredentialTypeSSSgvg",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -34004,8 +34846,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setOtpdType:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC8otpdTypeSSSgvs",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setAtmCredentialType:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC17atmCredentialTypeSSSgvs",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -34025,8 +34867,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC8otpdTypeSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC8otpdTypeSSSgvM",
+                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC17atmCredentialTypeSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC17atmCredentialTypeSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -34035,8 +34877,8 @@
           },
           {
             "kind": "Var",
-            "name": "dType",
-            "printedName": "dType",
+            "name": "otpCredentialType",
+            "printedName": "otpCredentialType",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -34054,8 +34896,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)dType",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC5dTypeSSSgvp",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(py)otpCredentialType",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC17otpCredentialTypeSSSgvp",
             "moduleName": "PayUUPIBoltBaseKit",
             "declAttributes": [
               "HasInitialValue",
@@ -34086,8 +34928,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)dType",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC5dTypeSSSgvg",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)otpCredentialType",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC17otpCredentialTypeSSSgvg",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -34121,8 +34963,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setDType:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC5dTypeSSSgvs",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail(im)setOtpCredentialType:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC17otpCredentialTypeSSSgvs",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -34142,8 +34984,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC5dTypeSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC5dTypeSSSgvM",
+                "usr": "s:18PayUUPIBoltBaseKit0aB13AccountDetailC17otpCredentialTypeSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB13AccountDetailC17otpCredentialTypeSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -36935,6 +37777,123 @@
                 "declKind": "Accessor",
                 "usr": "s:18PayUUPIBoltBaseKit0aB18PayeeAccountDetailC4noteSSSgvM",
                 "mangledName": "$s18PayUUPIBoltBaseKit0aB18PayeeAccountDetailC4noteSSSgvM",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "npciTxnId",
+            "printedName": "npciTxnId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltPayeeAccountDetail(py)npciTxnId",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB18PayeeAccountDetailC9npciTxnIdSSSgvp",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltPayeeAccountDetail(im)npciTxnId",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB18PayeeAccountDetailC9npciTxnIdSSSgvg",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltPayeeAccountDetail(im)setNpciTxnId:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB18PayeeAccountDetailC9npciTxnIdSSSgvs",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18PayUUPIBoltBaseKit0aB18PayeeAccountDetailC9npciTxnIdSSSgvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB18PayeeAccountDetailC9npciTxnIdSSSgvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -52059,35 +53018,19 @@
           },
           {
             "kind": "Var",
-            "name": "versionList",
-            "printedName": "versionList",
+            "name": "isCreditSupported",
+            "printedName": "isCreditSupported",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail]?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Array",
-                    "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "PayUUPIBoltBankVersionDetail",
-                        "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail",
-                        "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail"
-                      }
-                    ],
-                    "usr": "s:Sa"
-                  }
-                ],
-                "usr": "s:Sq"
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(py)versionList",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC11versionListSayAA0abe7VersionF0CGSgvp",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(py)isCreditSupported",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC17isCreditSupportedSbvp",
             "moduleName": "PayUUPIBoltBaseKit",
             "declAttributes": [
               "HasInitialValue",
@@ -52104,30 +53047,14 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail]?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Array",
-                        "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail]",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "PayUUPIBoltBankVersionDetail",
-                            "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail",
-                            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail"
-                          }
-                        ],
-                        "usr": "s:Sa"
-                      }
-                    ],
-                    "usr": "s:Sq"
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(im)versionList",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC11versionListSayAA0abe7VersionF0CGSgvg",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(im)isCreditSupported",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC17isCreditSupportedSbvg",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -52147,30 +53074,14 @@
                   },
                   {
                     "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail]?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Array",
-                        "printedName": "[PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail]",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "PayUUPIBoltBankVersionDetail",
-                            "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail",
-                            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail"
-                          }
-                        ],
-                        "usr": "s:Sa"
-                      }
-                    ],
-                    "usr": "s:Sq"
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(im)setVersionList:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC11versionListSayAA0abe7VersionF0CGSgvs",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(im)setIsCreditSupported:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC17isCreditSupportedSbvs",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "declAttributes": [
@@ -52190,8 +53101,101 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB10BankDetailC11versionListSayAA0abe7VersionF0CGSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC11versionListSayAA0abe7VersionF0CGSgvM",
+                "usr": "s:18PayUUPIBoltBaseKit0aB10BankDetailC17isCreditSupportedSbvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC17isCreditSupportedSbvM",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isUPICreditLineSupported",
+            "printedName": "isUPICreditLineSupported",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(py)isUPICreditLineSupported",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC24isUPICreditLineSupportedSbvp",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(im)isUPICreditLineSupported",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC24isUPICreditLineSupportedSbvg",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(im)setIsUPICreditLineSupported:",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC24isUPICreditLineSupportedSbvs",
+                "moduleName": "PayUUPIBoltBaseKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18PayUUPIBoltBaseKit0aB10BankDetailC24isUPICreditLineSupportedSbvM",
+                "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC24isUPICreditLineSupportedSbvM",
                 "moduleName": "PayUUPIBoltBaseKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -52201,26 +53205,157 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init()",
+            "printedName": "init(bankId:bankName:ifsc:bankCode:statusCode:iin:formatType:logo:isCreditSupported:isUPICreditLineSupported:)",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "PayUUPIBoltBankDetail",
                 "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBankDetail",
                 "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
               }
             ],
             "declKind": "Constructor",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(im)init",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailCACycfc",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(im)initWithBankId:bankName:ifsc:bankCode:statusCode:iin:formatType:logo:isCreditSupported:isUPICreditLineSupported:",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC6bankId0G4Name4ifsc0G4Code06statusK03iin10formatType4logo17isCreditSupported0q13UPICreditLineS0ACSSSg_A7NS2btcfc",
             "moduleName": "PayUUPIBoltBaseKit",
-            "overriding": true,
-            "implicit": true,
-            "objc_name": "init",
+            "objc_name": "initWithBankId:bankName:ifsc:bankCode:statusCode:iin:formatType:logo:isCreditSupported:isUPICreditLineSupported:",
             "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Override"
+              "AccessControl",
+              "ObjC"
             ],
             "init_kind": "Designated"
           },
@@ -52246,11 +53381,37 @@
             "usr": "s:18PayUUPIBoltBaseKit0aB10BankDetailC4fromACs7Decoder_p_tKcfc",
             "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailC4fromACs7Decoder_p_tKcfc",
             "moduleName": "PayUUPIBoltBaseKit",
-            "implicit": true,
             "declAttributes": [
+              "AccessControl",
               "Required"
             ],
             "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltBankDetail",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBankDetail",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankDetail(im)init",
+            "mangledName": "$s18PayUUPIBoltBaseKit0aB10BankDetailCACycfc",
+            "moduleName": "PayUUPIBoltBaseKit",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
             "init_kind": "Designated"
           },
           {
@@ -52288,420 +53449,6 @@
           "ObjC"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
-        "inheritsConvenienceInitializers": true,
-        "superclassNames": [
-          "ObjectiveC.NSObject"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Decodable",
-            "printedName": "Decodable",
-            "usr": "s:Se",
-            "mangledName": "$sSe"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Encodable",
-            "printedName": "Encodable",
-            "usr": "s:SE",
-            "mangledName": "$sSE"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          }
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "PayUUPIBoltBankVersionDetail",
-        "printedName": "PayUUPIBoltBankVersionDetail",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "no",
-            "printedName": "no",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail(py)no",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC2noSSSgvp",
-            "moduleName": "PayUUPIBoltBaseKit",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl",
-              "ObjC"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail(im)no",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC2noSSSgvg",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail(im)setNo:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC2noSSSgvs",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB17BankVersionDetailC2noSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC2noSSSgvM",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "desc",
-            "printedName": "desc",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail(py)desc",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC4descSSSgvp",
-            "moduleName": "PayUUPIBoltBaseKit",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl",
-              "ObjC"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail(im)desc",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC4descSSSgvg",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail(im)setDesc:",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC4descSSSgvs",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18PayUUPIBoltBaseKit0aB17BankVersionDetailC4descSSSgvM",
-                "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC4descSSSgvM",
-                "moduleName": "PayUUPIBoltBaseKit",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "PayUUPIBoltBankVersionDetail",
-                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail(im)init",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailCACycfc",
-            "moduleName": "PayUUPIBoltBaseKit",
-            "overriding": true,
-            "implicit": true,
-            "objc_name": "init",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Override"
-            ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(from:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "PayUUPIBoltBankVersionDetail",
-                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltBankVersionDetail",
-                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Decoder",
-                "printedName": "any Swift.Decoder",
-                "usr": "s:s7DecoderP"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:18PayUUPIBoltBaseKit0aB17BankVersionDetailC4fromACs7Decoder_p_tKcfc",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC4fromACs7Decoder_p_tKcfc",
-            "moduleName": "PayUUPIBoltBaseKit",
-            "implicit": true,
-            "declAttributes": [
-              "Required"
-            ],
-            "throwing": true,
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Function",
-            "name": "encode",
-            "printedName": "encode(to:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Encoder",
-                "printedName": "any Swift.Encoder",
-                "usr": "s:s7EncoderP"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:18PayUUPIBoltBaseKit0aB17BankVersionDetailC6encode2toys7Encoder_p_tKF",
-            "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC6encode2toys7Encoder_p_tKF",
-            "moduleName": "PayUUPIBoltBaseKit",
-            "implicit": true,
-            "throwing": true,
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltBankVersionDetail",
-        "mangledName": "$s18PayUUPIBoltBaseKit0aB17BankVersionDetailC",
-        "moduleName": "PayUUPIBoltBaseKit",
-        "declAttributes": [
-          "AccessControl",
-          "ObjC"
-        ],
-        "superclassUsr": "c:objc(cs)NSObject",
-        "inheritsConvenienceInitializers": true,
         "superclassNames": [
           "ObjectiveC.NSObject"
         ],
@@ -52939,63 +53686,63 @@
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltGetProfile.swift",
       "kind": "BooleanLiteral",
-      "offset": 966,
+      "offset": 1103,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltGetProfile.swift",
       "kind": "BooleanLiteral",
-      "offset": 1162,
+      "offset": 1299,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltPaymentParams.swift",
       "kind": "Dictionary",
-      "offset": 461,
+      "offset": 470,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltPaymentParams.swift",
       "kind": "StringLiteral",
-      "offset": 562,
+      "offset": 571,
       "length": 4,
       "value": "\"10\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltPaymentParams.swift",
       "kind": "StringLiteral",
-      "offset": 606,
+      "offset": 615,
       "length": 4,
       "value": "\"00\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltPaymentParams.swift",
       "kind": "StringLiteral",
-      "offset": 2067,
+      "offset": 4781,
       "length": 12,
       "value": "\"hashString\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltPaymentParams.swift",
       "kind": "StringLiteral",
-      "offset": 2119,
+      "offset": 4833,
       "length": 10,
       "value": "\"hashType\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltPaymentParams.swift",
       "kind": "StringLiteral",
-      "offset": 2169,
+      "offset": 4883,
       "length": 10,
       "value": "\"hashName\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltPaymentParams.swift",
       "kind": "StringLiteral",
-      "offset": 2219,
+      "offset": 4933,
       "length": 10,
       "value": "\"postSalt\""
     },
@@ -53026,6 +53773,13 @@
       "offset": 1996,
       "length": 14,
       "value": "\"availableBal\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltAccountDetail.swift",
+      "kind": "StringLiteral",
+      "offset": 2332,
+      "length": 10,
+      "value": "\"ifscCode\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltMakePayment.swift",
@@ -53078,10 +53832,31 @@
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltBankInfo.swift",
-      "kind": "StringLiteral",
-      "offset": 1340,
-      "length": 13,
-      "value": "\"description\""
+      "kind": "BooleanLiteral",
+      "offset": 1104,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltBankInfo.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1164,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltBankInfo.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1485,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltBaseKit\/PayUUPIBoltBaseKit\/Models\/PayUUPIBoltBankInfo.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1533,
+      "length": 5,
+      "value": "false"
     }
   ]
 }

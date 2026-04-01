@@ -409,6 +409,7 @@ SWIFT_CLASS("_TtC14PayUUPIBoltKit22PayUUPIBoltHybridUtils")
 
 @class PayUUPIBoltResponse;
 @class UIViewController;
+@class PayUUPIBoltBeneficiaryParams;
 SWIFT_CLASS("_TtC14PayUUPIBoltKit20PayUUPIBoltInterface")
 @interface PayUUPIBoltInterface : NSObject
 - (void)isUPIBoltEnabledWithCallback:(void (^ _Nonnull)(PayUUPIBoltResponse * _Nonnull))callback;
@@ -416,7 +417,7 @@ SWIFT_CLASS("_TtC14PayUUPIBoltKit20PayUUPIBoltInterface")
 - (NSString * _Nullable)getRegisteredMobileWithPg:(NSString * _Nonnull)pg SWIFT_WARN_UNUSED_RESULT;
 - (void)fetchBankListWithCallback:(void (^ _Nonnull)(PayUUPIBoltResponse * _Nonnull))callback;
 - (void)fetchAccountsWithIInIin:(NSString * _Nonnull)iin bankName:(NSString * _Nonnull)bankName bankCode:(NSString * _Nullable)bankCode bankId:(NSString * _Nullable)bankId vpa:(NSString * _Nullable)vpa requestType:(NSString * _Nullable)requestType isCCTxnEnabled:(BOOL)isCCTxnEnabled callback:(void (^ _Nonnull)(PayUUPIBoltResponse * _Nonnull))callback;
-- (void)fetchLinkedAccountsWithCallback:(void (^ _Nonnull)(PayUUPIBoltResponse * _Nonnull))callback;
+- (void)fetchLinkedAccountsWithBeneficiaryDetails:(NSArray<PayUUPIBoltBeneficiaryParams *> * _Nullable)beneficiaryDetails callback:(void (^ _Nonnull)(PayUUPIBoltResponse * _Nonnull))callback;
 - (void)checkBalanceWithParentVC:(UIViewController * _Nonnull)parentVC accountDetail:(PayUUPIBoltAccountDetail * _Nonnull)accountDetail callback:(void (^ _Nonnull)(PayUUPIBoltResponse * _Nonnull))callback;
 - (void)checkVPAWithVpa:(NSString * _Nonnull)vpa requestType:(NSString * _Nonnull)requestType callback:(void (^ _Nonnull)(PayUUPIBoltResponse * _Nonnull))callback;
 - (void)setVPAWithAccountDetail:(PayUUPIBoltAccountDetail * _Nonnull)accountDetail callback:(void (^ _Nonnull)(PayUUPIBoltResponse * _Nonnull))callback;
@@ -438,6 +439,7 @@ SWIFT_CLASS("_TtC14PayUUPIBoltKit20PayUUPIBoltInterface")
 - (void)deleteVPAWithVpa:(NSString * _Nonnull)vpa callback:(void (^ _Nonnull)(PayUUPIBoltResponse * _Nonnull))callback;
 - (void)fetchRegisteredVPAListWithCallback:(void (^ _Nonnull)(PayUUPIBoltResponse * _Nonnull))callback;
 - (void)clearCacheWithPg:(NSString * _Nonnull)pg;
+- (NSArray<PayUUPIBoltAccountDetail *> * _Nonnull)filterTPVAccountsWithBeneficiaryDetails:(NSArray<PayUUPIBoltBeneficiaryParams *> * _Nullable)beneficiaryDetails accountDetails:(NSArray<PayUUPIBoltAccountDetail *> * _Nonnull)accountDetails SWIFT_WARN_UNUSED_RESULT;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
