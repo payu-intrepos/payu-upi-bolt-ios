@@ -7,5 +7,4 @@ framework module PayUUPIBoltUIKit {
 
 module PayUUPIBoltUIKit.Swift {
   header "PayUUPIBoltUIKit-Swift.h"
-  requires objc
 }

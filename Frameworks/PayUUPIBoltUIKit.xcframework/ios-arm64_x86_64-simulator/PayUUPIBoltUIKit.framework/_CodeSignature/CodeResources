@@ -10,7 +10,7 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		UN6wx1lD+pvP+7Y7fXpix+9A9dg=
+		KC4GrT5O1Yf2rvEDUDMOzLp1L+0=
 		</data>
 		<key>BalanceErrorView.nib</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Headers/PayUUPIBoltUIKit-Swift.h</key>
 		<data>
-		JUhGXpfNF3LeGp4ffITfsi+2Ek8=
+		IbGz0bxkM9Bkeyg0CcvEt1YS+5U=
 		</data>
 		<key>Headers/PayUUPIBoltUIKit.h</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		3n68hM5Bbx1CrEl/QKDEask3q1I=
+		iVsZZZDtxpLOdiqrgzP5Cngu8ds=
 		</data>
 		<key>Main.storyboardc/AlertVC.nib/objects-14.0+.nib</key>
 		<data>
@@ -174,7 +174,7 @@
 		</data>
 		<key>Management.storyboardc/RE9-kn-MMI-view-GNf-PN-KeK.nib/runtime.nib</key>
 		<data>
-		l7ziQbPc/43/W5Qob4wrW9ji9fY=
+		fM6gZhhOVgWPGUJA9qmD29xrtNI=
 		</data>
 		<key>Management.storyboardc/RaiseDisputeVC.nib/objects-14.0+.nib</key>
 		<data>
@@ -242,47 +242,47 @@
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		bFw+ZsMChzOKdESZrAlsD7vA25g=
+		gQaY5OBTLIlgt04MpE2hPBoFa3c=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		s85n9eEueEJ+UipPoC5JeMw7mz4=
+		9IJKJk3rOIUBHMmmPXLsgnVmvz4=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		9IFbDAff96K6pMfWDtAdOiDDCvE=
+		Vo2TboN+IkVuy5K7CI7Juxy8oVs=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		s85n9eEueEJ+UipPoC5JeMw7mz4=
+		9IJKJk3rOIUBHMmmPXLsgnVmvz4=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ZEv42UMOkZGqLUyBluUdkB1VLlo=
+		25JPQCVNW+64fYINK7WjTFwPIXM=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		bFw+ZsMChzOKdESZrAlsD7vA25g=
+		gQaY5OBTLIlgt04MpE2hPBoFa3c=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		vZFKSMjwy/nDVuqIdxhatEyzrEU=
+		/07kbHl8isqNxwAdW1dQ6Oo4FQ8=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ohaaCrRF1GJQQbKTCUFFw8FNjrs=
+		e+1XlyTI2bBsO2m5DBhBi3WVMoA=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		vZFKSMjwy/nDVuqIdxhatEyzrEU=
+		/07kbHl8isqNxwAdW1dQ6Oo4FQ8=
 		</data>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		BTIsytYyGPwv7DVzK2JCofUFsME=
+		jsWHzp4yUD/N2/wvIvqkpkNjNTg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		AvtCKHlvCbxXNDwulQwq3MG7eLA=
+		WVDYPXSUEUtVP8/rC+1PkbOWAJ4=
 		</data>
 		<key>NavigationView.nib</key>
 		<data>
@@ -430,7 +430,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ld3ShNfYC7u25HLFBLV8peZK8V7G1I4+U8y/gUutyXU=
+			ZOKnEu7ImA/hHLxeYW6M+eBNPHy6gf2l4q8efmUcOR4=
 			</data>
 		</dict>
 		<key>BalanceErrorView.nib</key>
@@ -479,7 +479,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			83oudrUsSO34IU7h+4blxOlPq/ruqsYdwd38do+vXaY=
+			yLzHiSymuCC57NQ0XdKHbJaaSrYciP4I2NATOGdoFfw=
 			</data>
 		</dict>
 		<key>Headers/PayUUPIBoltUIKit.h</key>
@@ -710,7 +710,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			v7ADvx9GLERUnFQe32+Ywzs5ZpW91ZaoE5BvrAiPmyk=
+			5+Mut9d+6vaM08X9RD4ncQ40CNnUIDuWG9XRALmBt2w=
 			</data>
 		</dict>
 		<key>Management.storyboardc/RaiseDisputeVC.nib/objects-14.0+.nib</key>
@@ -829,77 +829,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zHr+GWd54G8DG9W6YF5KLnccP+OtHKsrEkMJZXUG0U8=
+			O9eKv9MxANZ/9D4PzlmWUqXRyYb36Zs8+tZVF7ubqOQ=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			z8I3otAYbW+hSTWw3Ckr9oRFP7P9PlbaFP0vqziLymc=
+			ScUb9/iWCRuBOuVB1u2v5HUa3M4RW39eTL5VFuL1fOQ=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nhjAL9HNVhLjW6WCbyZx7RSY1Ee+Rh6jl4bIdfW+gtQ=
+			Q1WL9lNYqdjiPKLEJeO5I6JKyvUZK0rbeVQzQ7zWSaE=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			z8I3otAYbW+hSTWw3Ckr9oRFP7P9PlbaFP0vqziLymc=
+			ScUb9/iWCRuBOuVB1u2v5HUa3M4RW39eTL5VFuL1fOQ=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			m5BkfE37cTymoAVfD4mJMjbLuVswxSNZNt0BWO4LfoU=
+			JKtLNyxMTgGwqzXCEqU22OqbsbMzIjN1iUGwE1DPnr8=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zHr+GWd54G8DG9W6YF5KLnccP+OtHKsrEkMJZXUG0U8=
+			O9eKv9MxANZ/9D4PzlmWUqXRyYb36Zs8+tZVF7ubqOQ=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mVFMPUEhiNbfXh6EQXVLIPIdHhmh+bDFmLOag5LkZRA=
+			VNDQ5NtR2EoOc8mfg6UJASiMr/qW17rHsWsGw0Jyanc=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Zt3ADyqs+w45nCN8oCOkDx9gBEecwSy+zC91fvIYLbE=
+			hvw0h6pLxXedVbghuCK6+drIVeZbsgpI5YY1qHtTkYw=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mVFMPUEhiNbfXh6EQXVLIPIdHhmh+bDFmLOag5LkZRA=
+			VNDQ5NtR2EoOc8mfg6UJASiMr/qW17rHsWsGw0Jyanc=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltUIKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yBHosgMJblNFNTglXo/jmaoyhxFZGLZ//tP5oz0ZcR0=
+			11GXnHeFvQ4qYWdL6QzZvMqVrMv7yYasguaKJWUqJLY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ahtL0zSyGcS/aJyPZikP4PPTYWNi/SaPQOlYDDD3Lzo=
+			5fL1iByGlfd+elx6dK+UW2Mha/EeZ+his7VDTeaBslU=
 			</data>
 		</dict>
 		<key>NavigationView.nib</key>

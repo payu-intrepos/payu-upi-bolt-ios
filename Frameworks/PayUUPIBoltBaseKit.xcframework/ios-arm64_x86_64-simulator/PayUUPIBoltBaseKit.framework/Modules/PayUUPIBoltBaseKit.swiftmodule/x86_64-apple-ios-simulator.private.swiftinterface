@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
-// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltBaseKit
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+// swift-compiler-version: Apple Swift version 6.3 effective-5.10 (swiftlang-6.3.0.123.5 clang-2100.0.123.102)
+// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltBaseKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3
 import Foundation
 @_exported import PayUUPIBoltBaseKit
 import Swift
@@ -218,9 +218,7 @@ public typealias PayUUPIBoltCallBack = (_ response: PayUUPIBoltBaseKit.PayUUPIBo
   @objc public var accountNumber: Swift.String
   @objc public var ifsc: Swift.String
   @objc public init(accountNumber: Swift.String, ifsc: Swift.String)
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func copy(with zone: ObjectiveC.NSZone? = nil) -> Any
-  #endif
   @objc deinit
   public func encode(to encoder: any Swift.Encoder) throws
   required public init(from decoder: any Swift.Decoder) throws
@@ -332,9 +330,7 @@ public typealias PayUUPIBoltRetryGenerationCompletion = (_ bool: Swift.Bool) -> 
   @objc public init(txnId: Swift.String, amount: Swift.String, productInfo: Swift.String, firstName: Swift.String, surl: Swift.String, furl: Swift.String)
   required public init(from decoder: any Swift.Decoder) throws
   public func encode(to encoder: any Swift.Encoder) throws
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func copy(with zone: ObjectiveC.NSZone? = nil) -> Any
-  #endif
   @objc deinit
 }
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltUserDefines : ObjectiveC.NSObject, Swift.Codable {
@@ -483,9 +479,7 @@ public typealias PayUUPIBoltRetryGenerationCompletion = (_ bool: Swift.Bool) -> 
   @objc public var baltime: Swift.String?
   @objc public var intlAccFlag: Swift.String?
   @objc public var preferredFlag: Swift.String?
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func copy(with zone: ObjectiveC.NSZone? = nil) -> Any
-  #endif
   @objc override dynamic public init()
   @objc deinit
   public func encode(to encoder: any Swift.Encoder) throws
@@ -544,14 +538,10 @@ public typealias PayUUPIBoltRetryGenerationCompletion = (_ bool: Swift.Bool) -> 
 @objc public class PayUUPIBoltError : ObjectiveC.NSObject, Foundation.LocalizedError {
   @objc public var message: Swift.String
   @objc public var errorCode: Swift.Int
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public init(message: Swift.String?, code: Swift.Int = 1)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public var errorDescription: Swift.String? {
     @objc get
   }
-  #endif
   @objc deinit
 }
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltTransactionHistory : ObjectiveC.NSObject, Swift.Codable {
@@ -685,9 +675,7 @@ public typealias PayUUPIBoltRetryGenerationCompletion = (_ bool: Swift.Bool) -> 
   @objc public var logo: Swift.String?
   @objc public var isCreditSupported: Swift.Bool
   @objc public var isUPICreditLineSupported: Swift.Bool
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public init(bankId: Swift.String? = nil, bankName: Swift.String? = nil, ifsc: Swift.String? = nil, bankCode: Swift.String? = nil, statusCode: Swift.String? = nil, iin: Swift.String? = nil, formatType: Swift.String? = nil, logo: Swift.String? = nil, isCreditSupported: Swift.Bool = false, isUPICreditLineSupported: Swift.Bool = false)
-  #endif
   required public init(from decoder: any Swift.Decoder) throws
   @objc deinit
   public func encode(to encoder: any Swift.Encoder) throws

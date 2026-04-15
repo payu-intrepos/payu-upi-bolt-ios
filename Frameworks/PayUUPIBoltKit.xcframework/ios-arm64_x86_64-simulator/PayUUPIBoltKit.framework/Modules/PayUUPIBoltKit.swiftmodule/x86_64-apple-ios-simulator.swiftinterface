@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
-// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltKit
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+// swift-compiler-version: Apple Swift version 6.3 effective-5.10 (swiftlang-6.3.0.123.5 clang-2100.0.123.102)
+// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3
 import CommonCrypto
 import Foundation
 import MessageUI
@@ -97,15 +97,9 @@ import _SwiftConcurrencyShims
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers @objcMembers open class PayUUPIBoltHybridUtils : ObjectiveC.NSObject {
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public class func getBaseConfig(_ configDict: [Swift.String : Any]?) -> PayUUPIBoltBaseKit.PayUUPIBoltBaseConfig?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public class func getPaymentParams(_ paramsDict: [Swift.String : Any]?) -> PayUUPIBoltBaseKit.PayUUPIBoltPaymentParams?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public class func getAccountDetail(_ arguments: [Swift.String : Any]?) -> PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail
-  #endif
   @objc override dynamic public init()
   @objc deinit
 }
@@ -117,32 +111,20 @@ extension PayUUPIBoltKit.PayUUPIBoltHybridUtils {
     case paymentParamNotSet
     case configParamNotSet
     case invalidMethodName
-    #if compiler(>=5.3) && $NonescapableTypes
     public init?(rawValue: Swift.Int)
-    #endif
     public typealias RawValue = Swift.Int
     public var rawValue: Swift.Int {
       get
     }
   }
   public class func getErrorObjectFor(errorType: PayUUPIBoltKit.PayUUPIBoltHybridUtils.PayUErrorType) -> Foundation.NSError
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc dynamic public class func handlerResponse(response: Any?) -> [Swift.String : Any]
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   public class func encodeToJSONString<T>(_ object: T) -> Swift.String? where T : Swift.Encodable
-  #endif
 }
 extension PayUUPIBoltKit.PayUUPIBoltHybridUtils {
-  #if compiler(>=5.3) && $NonescapableTypes
   public class func setValueIfAvailable<T>(propertyName: inout T, keyName: Swift.String, dictionary: [Swift.String : Any]?)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   public class func setValueIfAvailable<T>(propertyName: inout T, value: Any?)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   public class func getValueIfAvailable<T>(value: Any?, type: T.Type) -> T?
-  #endif
 }
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltHybridResponseMethodName : ObjectiveC.NSObject {
   @objc public static let handlePayURetry: Swift.String
@@ -153,12 +135,8 @@ extension PayUUPIBoltKit.PayUUPIBoltHybridUtils {
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltHybridResponseTransformer : ObjectiveC.NSObject {
   @objc public func onPayUHandleRetry(for errorCode: Swift.Int, errorMessage: Swift.String, onCompletion: @escaping PayUUPIBoltBaseKit.PayUUPIBoltRetryGenerationCompletion) -> [Swift.String : Any]
   @objc public func generateHash(for param: [Swift.String : Swift.String], onCompletion: @escaping PayUUPIBoltKit.PayUUPIBoltHashGenerationCompletion) -> [Swift.String : Swift.String]
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func hashGenerated(args: Any?, errorCallback: @escaping ((any Swift.Error)?) -> Swift.Void)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func retryHandled(args: Any?, errorCallback: @escaping ((any Swift.Error)?) -> Swift.Void)
-  #endif
   @objc override dynamic public init()
   @objc deinit
 }
@@ -170,9 +148,7 @@ extension PayUUPIBoltKit.PayUUPIBoltHybridUtils {
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc public class PayUUPIBolt : ObjectiveC.NSObject {
   @objc public class func initSDK(config: PayUUPIBoltBaseKit.PayUUPIBoltBaseConfig, delegate: any PayUUPIBoltKit.PayUUPIBoltDelegate) -> PayUUPIBoltKit.PayUUPIBoltInterface
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public class func getInstance() -> PayUUPIBoltKit.PayUUPIBoltInterface?
-  #endif
   @objc public class func reset()
   @objc public class func isRegistered(with pg: Swift.String) -> Swift.Bool
   @objc public class func clearCache(with pg: Swift.String)
@@ -203,16 +179,10 @@ extension UIKit.UIDevice {
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltInterface : ObjectiveC.NSObject {
   @objc public func isUPIBoltEnabled(callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func checkDeviceStatus(parentVC: UIKit.UIViewController, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func getRegisteredMobile(pg: Swift.String) -> Swift.String?
-  #endif
   @objc public func fetchBankList(callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func fetchAccountsWithIIn(iin: Swift.String, bankName: Swift.String, bankCode: Swift.String?, bankId: Swift.String?, vpa: Swift.String?, requestType: Swift.String?, isCCTxnEnabled: Swift.Bool, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func fetchLinkedAccounts(beneficiaryDetails: [PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams]? = nil, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
-  #endif
   @objc public func checkBalance(parentVC: UIKit.UIViewController, accountDetail: PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func checkVPA(vpa: Swift.String, requestType: Swift.String, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func setVPA(accountDetail: PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
@@ -234,9 +204,7 @@ extension UIKit.UIDevice {
   @objc public func deleteVPA(vpa: Swift.String, callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func fetchRegisteredVPAList(callback: @escaping PayUUPIBoltKit.PayUUPIBoltCallBack)
   @objc public func clearCache(pg: Swift.String)
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func filterTPVAccounts(beneficiaryDetails: [PayUUPIBoltBaseKit.PayUUPIBoltBeneficiaryParams]?, accountDetails: [PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail]) -> [PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail]
-  #endif
   @objc override dynamic public init()
   @objc deinit
 }

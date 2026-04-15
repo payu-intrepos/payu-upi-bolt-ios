@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
-// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltUIKit
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+// swift-compiler-version: Apple Swift version 6.3 effective-5.10 (swiftlang-6.3.0.123.5 clang-2100.0.123.102)
+// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltUIKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3
 import DeveloperToolsSupport
 import Foundation
 import PayUAnalyticsKit
@@ -26,12 +26,8 @@ import _SwiftConcurrencyShims
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc public class PayUUPIBoltUI : ObjectiveC.NSObject {
   @objc public class func initSDK(parentVC: UIKit.UIViewController, config: PayUUPIBoltUIKit.PayUUPIBoltUIConfig, delegate: any PayUUPIBoltUIKit.PayUUPIBoltUIDelegate) -> PayUUPIBoltUIKit.PayUUPIBoltUIInterface
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public class func initSDK(parentVC: UIKit.UIViewController, configJSON: Any?, delegate: any PayUUPIBoltUIKit.PayUUPIBoltUIDelegate) -> PayUUPIBoltUIKit.PayUUPIBoltUIInterface?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public class func getInstance() -> PayUUPIBoltUIKit.PayUUPIBoltUIInterface?
-  #endif
   @objc public class func reset()
   @objc public class func isRegistered(with pg: Swift.String) -> Swift.Bool
   @objc public class func clearCache(with pg: Swift.String)
@@ -47,26 +43,14 @@ import _SwiftConcurrencyShims
   @objc deinit
 }
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltUIHybridResponseTransformer : ObjectiveC.NSObject {
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func onError(_ error: (any Swift.Error)?) -> Any?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func onPayUCancel(isTxnInitiated: Swift.Bool) -> Any?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func onPayUFailure(response: PayUUPIBoltBaseKit.PayUUPIBoltResponse) -> Any?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func onPayUSuccess(response: PayUUPIBoltBaseKit.PayUUPIBoltResponse) -> Any?
-  #endif
   @objc public func onPayUHandleRetry(for errorCode: Swift.Int, errorMessage: Swift.String, onCompletion: @escaping PayUUPIBoltBaseKit.PayUUPIBoltRetryGenerationCompletion) -> [Swift.String : Any]
   @objc public func generateHash(for param: [Swift.String : Swift.String], onCompletion: @escaping PayUUPIBoltKit.PayUUPIBoltHashGenerationCompletion) -> [Swift.String : Swift.String]
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func hashGenerated(args: Any?, errorCallback: @escaping ((any Swift.Error)?) -> Swift.Void)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func retryHandled(args: Any?, errorCallback: @escaping ((any Swift.Error)?) -> Swift.Void)
-  #endif
   @objc override dynamic public init()
   @objc deinit
 }
@@ -87,9 +71,7 @@ import _SwiftConcurrencyShims
   case manageUPIAccounts
   case dispute
   case deregisterUPI
-  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
-  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -99,22 +81,14 @@ import _SwiftConcurrencyShims
   @objc public func isUPIBoltEnabled(callback: @escaping PayUUPIBoltBaseKit.PayUUPIBoltCallBack)
   @objc public func registerAndPay(paymentParams: PayUUPIBoltBaseKit.PayUUPIBoltPaymentParams)
   @objc public func openUPIManagement(screenType: PayUUPIBoltUIKit.PayUUPIBoltUIScreenType)
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func registerAndPay(paymentParamsJSON: Any?)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func openUPIManagement(screenTypeString: Any?)
-  #endif
   @objc override dynamic public init()
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers @objcMembers public class PayUUPIBoltUIHybridUtils : PayUUPIBoltKit.PayUUPIBoltHybridUtils {
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public class func getUIConfig(_ configDict: [Swift.String : Any]?) -> PayUUPIBoltUIKit.PayUUPIBoltUIConfig?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public class func getScreenType(_ string: Swift.String?) -> PayUUPIBoltUIKit.PayUUPIBoltUIScreenType
-  #endif
   @objc override dynamic public init()
   @objc deinit
 }
@@ -126,26 +100,6 @@ import _SwiftConcurrencyShims
   @objc public init(regular: Swift.String, medium: Swift.String, semibold: Swift.String, bold: Swift.String)
   @objc public static func set(fontFamily: PayUUPIBoltUIKit.PayUFontFamily)
   @objc public static func reset()
-  @objc deinit
-}
-@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc public class ScreenProtector : ObjectiveC.NSObject {
-  @objc public static let shared: PayUUPIBoltUIKit.ScreenProtector
-  @objc public var isEnabled: Swift.Bool
-  @objc public func startScreenshotProtection(for view: UIKit.UIView)
-  @objc public func stopScreenshotProtection(for view: UIKit.UIView)
-  @objc public func startScreenRecordingProtection()
-  @objc public func stopScreenRecordingProtection()
-  @objc deinit
-}
-@objc @_inheritsConvenienceInitializers @IBDesignable @_Concurrency.MainActor @preconcurrency public class SecureContainerView : UIKit.UIView {
-  @_Concurrency.MainActor @preconcurrency @objc override dynamic public func layoutSubviews()
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_Concurrency.MainActor @preconcurrency @objc override dynamic public func willMove(toWindow newWindow: UIKit.UIWindow?)
-  #endif
-  @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
-  #endif
   @objc deinit
 }
 extension UIKit.UIFont {

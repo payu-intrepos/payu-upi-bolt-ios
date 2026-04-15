@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
-// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltCoreKit
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+// swift-compiler-version: Apple Swift version 6.3 effective-5.10 (swiftlang-6.3.0.123.5 clang-2100.0.123.102)
+// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltCoreKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3
 import CommonCrypto
 import CoreLocation
 import CoreTelephony
@@ -19,9 +19,7 @@ import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltCoreInterface : ObjectiveC.NSObject {
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func getRegisteredMobile(pg: Swift.String) -> Swift.String?
-  #endif
   @objc public func checkDeviceStatus(parentVC: UIKit.UIViewController, callback: @escaping PayUUPIBoltBaseKit.PayUUPIBoltCallBack)
   @objc public func fetchBankList(isCCTxnEnabled: Swift.Bool, callback: @escaping PayUUPIBoltBaseKit.PayUUPIBoltCallBack)
   @objc public func fetchAccountList(bankCode: Swift.String, bankId: Swift.String, iin: Swift.String, accountType: Swift.String, vpa: Swift.String, requestType: Swift.String, callback: @escaping PayUUPIBoltBaseKit.PayUUPIBoltCallBack)
@@ -46,12 +44,8 @@ import _SwiftConcurrencyShims
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc public class PayUUPIBoltCore : ObjectiveC.NSObject {
   @objc public class func initSDK(config: PayUUPIBoltBaseKit.PayUUPIBoltBaseConfig, delegate: any PayUUPIBoltBaseKit.PayUUPIBoltBaseDelegate) -> PayUUPIBoltCoreKit.PayUUPIBoltCoreInterface
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public class func getInstance() -> PayUUPIBoltCoreKit.PayUUPIBoltCoreInterface?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   @objc public class func setBearerToken(token: Swift.String?)
-  #endif
   @objc public class func reset()
   @objc deinit
 }
