@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.3 effective-5.10 (swiftlang-6.3.0.123.5 clang-2100.0.123.102)
+// swift-compiler-version: Apple Swift version 6.3.3 effective-5.10 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
 // swift-module-flags: -target arm64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltUIKit
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.3
 import DeveloperToolsSupport
 import Foundation
 import PayUAnalyticsKit
@@ -19,6 +19,21 @@ import _StringProcessing
 import _SwiftConcurrencyShims
 @objc @_inheritsConvenienceInitializers @objcMembers public class PayUUPIBoltUIHybridConstants : PayUUPIBoltKit.PayUUPIBoltHybridConstants {
   @_hasMissingDesignatedInitializers @objcMembers public class ScreenType {
+    @objc deinit
+  }
+  @_hasMissingDesignatedInitializers @objcMembers public class UICustomisation {
+    @objc public static let uiCustomisation: Swift.String
+    @objc public static let colorCustomisation: Swift.String
+    @objc public static let buttonCustomisation: Swift.String
+    @objc public static let fontFamily: Swift.String
+    @objc public static let primaryColor: Swift.String
+    @objc public static let secondaryColor: Swift.String
+    @objc public static let textColor: Swift.String
+    @objc public static let cornerRadius: Swift.String
+    @objc public static let regular: Swift.String
+    @objc public static let medium: Swift.String
+    @objc public static let semibold: Swift.String
+    @objc public static let bold: Swift.String
     @objc deinit
   }
   @objc override dynamic public init()
@@ -92,13 +107,13 @@ import _SwiftConcurrencyShims
   @objc override dynamic public init()
   @objc deinit
 }
-@objc public class PayUFontFamily : ObjectiveC.NSObject {
+@objc public class PayUUPIBoltFontFamily : ObjectiveC.NSObject {
   @objc public var regular: Swift.String
   @objc public var medium: Swift.String
   @objc public var semibold: Swift.String
   @objc public var bold: Swift.String
   @objc public init(regular: Swift.String, medium: Swift.String, semibold: Swift.String, bold: Swift.String)
-  @objc public static func set(fontFamily: PayUUPIBoltUIKit.PayUFontFamily)
+  @objc public static func set(fontFamily: PayUUPIBoltUIKit.PayUUPIBoltFontFamily)
   @objc public static func reset()
   @objc deinit
 }
@@ -120,8 +135,28 @@ extension UIKit.UITextView {
   @objc @_Concurrency.MainActor @preconcurrency dynamic public func payuCustomizeFont()
 }
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltUIConfig : PayUUPIBoltBaseKit.PayUUPIBoltBaseConfig {
+  @objc public var uiCustomisation: PayUUPIBoltUIKit.PayUUPIBoltUICustomisation?
   @objc override dynamic public init()
   @objc override public init(merchantName: Swift.String, merchantKey: Swift.String, phone: Swift.String, email: Swift.String, refId: Swift.String, pluginTypes: [Swift.String], excludedBanksIINs: [Swift.String] = super, clientId: Swift.String = super, isProduction: Swift.Bool)
+  @objc deinit
+}
+@objc public class PayUUPIBoltUICustomisation : ObjectiveC.NSObject {
+  @objc public var colorCustomisation: PayUUPIBoltUIKit.PayUUPIBoltUIColor?
+  @objc public var buttonCustomisation: PayUUPIBoltUIKit.PayUUPIBoltUIButton?
+  @objc public var fontFamily: PayUUPIBoltUIKit.PayUUPIBoltFontFamily?
+  @objc public init(colorCustomisation: PayUUPIBoltUIKit.PayUUPIBoltUIColor?, buttonCustomisation: PayUUPIBoltUIKit.PayUUPIBoltUIButton?, fontFamily: PayUUPIBoltUIKit.PayUUPIBoltFontFamily?)
+  @objc deinit
+}
+@objc public class PayUUPIBoltUIColor : ObjectiveC.NSObject {
+  @objc public var primaryColor: UIKit.UIColor
+  @objc public var secondaryColor: UIKit.UIColor
+  @objc public init(primaryColor: UIKit.UIColor, secondaryColor: UIKit.UIColor)
+  @objc deinit
+}
+@objc public class PayUUPIBoltUIButton : PayUUPIBoltUIKit.PayUUPIBoltUIColor {
+  @objc public var cornerRadius: CoreFoundation.CGFloat
+  @objc public var textColor: UIKit.UIColor?
+  @objc public init(cornerRadius: CoreFoundation.CGFloat = 0, textColor: UIKit.UIColor? = nil, primaryColor: UIKit.UIColor? = nil, secondaryColor: UIKit.UIColor? = nil)
   @objc deinit
 }
 extension PayUUPIBoltUIKit.PayUUPIBoltUIScreenType : Swift.Equatable {}
