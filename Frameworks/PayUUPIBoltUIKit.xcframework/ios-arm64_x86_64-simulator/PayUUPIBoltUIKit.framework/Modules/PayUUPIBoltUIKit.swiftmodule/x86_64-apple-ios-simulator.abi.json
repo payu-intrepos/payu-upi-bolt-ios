@@ -57,6 +57,674 @@
             ]
           },
           {
+            "kind": "TypeDecl",
+            "name": "UICustomisation",
+            "printedName": "UICustomisation",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "uiCustomisation",
+                "printedName": "uiCustomisation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC15uiCustomisationSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC15uiCustomisationSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC15uiCustomisationSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC15uiCustomisationSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "colorCustomisation",
+                "printedName": "colorCustomisation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC18colorCustomisationSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC18colorCustomisationSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC18colorCustomisationSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC18colorCustomisationSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "buttonCustomisation",
+                "printedName": "buttonCustomisation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC19buttonCustomisationSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC19buttonCustomisationSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC19buttonCustomisationSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC19buttonCustomisationSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "fontFamily",
+                "printedName": "fontFamily",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC10fontFamilySSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC10fontFamilySSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC10fontFamilySSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC10fontFamilySSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "primaryColor",
+                "printedName": "primaryColor",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC12primaryColorSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC12primaryColorSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC12primaryColorSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC12primaryColorSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "secondaryColor",
+                "printedName": "secondaryColor",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC14secondaryColorSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC14secondaryColorSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC14secondaryColorSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC14secondaryColorSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "textColor",
+                "printedName": "textColor",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC9textColorSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC9textColorSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC9textColorSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC9textColorSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "cornerRadius",
+                "printedName": "cornerRadius",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC12cornerRadiusSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC12cornerRadiusSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC12cornerRadiusSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC12cornerRadiusSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "regular",
+                "printedName": "regular",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC7regularSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC7regularSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC7regularSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC7regularSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "medium",
+                "printedName": "medium",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC6mediumSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC6mediumSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC6mediumSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC6mediumSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "semibold",
+                "printedName": "semibold",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC8semiboldSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC8semiboldSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC8semiboldSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC8semiboldSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "bold",
+                "printedName": "bold",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC4boldSSvpZ",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC4boldSSvpZ",
+                "moduleName": "PayUUPIBoltUIKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC4boldSSvgZ",
+                    "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC4boldSSvgZ",
+                    "moduleName": "PayUUPIBoltUIKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Class",
+            "usr": "s:16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB17UIHybridConstantsC15UICustomisationC",
+            "moduleName": "PayUUPIBoltUIKit",
+            "declAttributes": [
+              "AccessControl",
+              "ObjCMembers"
+            ],
+            "hasMissingDesignatedInitializers": true,
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init()",
@@ -653,6 +1321,16 @@
         "printedName": "PayUUPIBoltKit",
         "declKind": "Import",
         "moduleName": "PayUUPIBoltUIKit"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "PayUUPIBoltUIKit",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -3346,6 +4024,13 @@
         "moduleName": "PayUUPIBoltUIKit"
       },
       {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "PayUUPIBoltUIKit"
+      },
+      {
         "kind": "TypeDecl",
         "name": "PayUUPIBoltUIHybridUtils",
         "printedName": "PayUUPIBoltUIHybridUtils",
@@ -3609,8 +4294,8 @@
       },
       {
         "kind": "TypeDecl",
-        "name": "PayUFontFamily",
-        "printedName": "PayUFontFamily",
+        "name": "PayUUPIBoltFontFamily",
+        "printedName": "PayUUPIBoltFontFamily",
         "children": [
           {
             "kind": "Var",
@@ -3625,8 +4310,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(py)regular",
-            "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC7regularSSvp",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(py)regular",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC7regularSSvp",
             "moduleName": "PayUUPIBoltUIKit",
             "declAttributes": [
               "HasStorage",
@@ -3649,8 +4334,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(im)regular",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC7regularSSvg",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(im)regular",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC7regularSSvg",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "declAttributes": [
@@ -3676,8 +4361,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(im)setRegular:",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC7regularSSvs",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(im)setRegular:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC7regularSSvs",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "declAttributes": [
@@ -3697,8 +4382,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:16PayUUPIBoltUIKit0A11UFontFamilyC7regularSSvM",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC7regularSSvM",
+                "usr": "s:16PayUUPIBoltUIKit0aB10FontFamilyC7regularSSvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC7regularSSvM",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -3718,8 +4403,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(py)medium",
-            "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC6mediumSSvp",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(py)medium",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC6mediumSSvp",
             "moduleName": "PayUUPIBoltUIKit",
             "declAttributes": [
               "HasStorage",
@@ -3741,8 +4426,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(im)medium",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC6mediumSSvg",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(im)medium",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC6mediumSSvg",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "declAttributes": [
@@ -3768,8 +4453,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(im)setMedium:",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC6mediumSSvs",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(im)setMedium:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC6mediumSSvs",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "declAttributes": [
@@ -3789,8 +4474,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:16PayUUPIBoltUIKit0A11UFontFamilyC6mediumSSvM",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC6mediumSSvM",
+                "usr": "s:16PayUUPIBoltUIKit0aB10FontFamilyC6mediumSSvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC6mediumSSvM",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -3810,8 +4495,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(py)semibold",
-            "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC8semiboldSSvp",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(py)semibold",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC8semiboldSSvp",
             "moduleName": "PayUUPIBoltUIKit",
             "declAttributes": [
               "HasStorage",
@@ -3833,8 +4518,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(im)semibold",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC8semiboldSSvg",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(im)semibold",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC8semiboldSSvg",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "declAttributes": [
@@ -3860,8 +4545,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(im)setSemibold:",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC8semiboldSSvs",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(im)setSemibold:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC8semiboldSSvs",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "declAttributes": [
@@ -3881,8 +4566,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:16PayUUPIBoltUIKit0A11UFontFamilyC8semiboldSSvM",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC8semiboldSSvM",
+                "usr": "s:16PayUUPIBoltUIKit0aB10FontFamilyC8semiboldSSvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC8semiboldSSvM",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -3902,8 +4587,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(py)bold",
-            "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC4boldSSvp",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(py)bold",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC4boldSSvp",
             "moduleName": "PayUUPIBoltUIKit",
             "declAttributes": [
               "HasStorage",
@@ -3925,8 +4610,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(im)bold",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC4boldSSvg",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(im)bold",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC4boldSSvg",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "declAttributes": [
@@ -3952,8 +4637,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(im)setBold:",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC4boldSSvs",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(im)setBold:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC4boldSSvs",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "declAttributes": [
@@ -3973,8 +4658,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:16PayUUPIBoltUIKit0A11UFontFamilyC4boldSSvM",
-                "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC4boldSSvM",
+                "usr": "s:16PayUUPIBoltUIKit0aB10FontFamilyC4boldSSvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC4boldSSvM",
                 "moduleName": "PayUUPIBoltUIKit",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -3988,9 +4673,9 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "PayUFontFamily",
-                "printedName": "PayUUPIBoltUIKit.PayUFontFamily",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily"
+                "name": "PayUUPIBoltFontFamily",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily"
               },
               {
                 "kind": "TypeNominal",
@@ -4018,8 +4703,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(im)initWithRegular:medium:semibold:bold:",
-            "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC7regular6medium8semibold4boldACSS_S3Stcfc",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(im)initWithRegular:medium:semibold:bold:",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC7regular6medium8semibold4boldACSS_S3Stcfc",
             "moduleName": "PayUUPIBoltUIKit",
             "objc_name": "initWithRegular:medium:semibold:bold:",
             "declAttributes": [
@@ -4041,14 +4726,14 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "PayUFontFamily",
-                "printedName": "PayUUPIBoltUIKit.PayUFontFamily",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily"
+                "name": "PayUUPIBoltFontFamily",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily"
               }
             ],
             "declKind": "Func",
-            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(cm)setWithFontFamily:",
-            "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC3set04fontE0yAC_tFZ",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(cm)setWithFontFamily:",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC3set04fontE0yAC_tFZ",
             "moduleName": "PayUUPIBoltUIKit",
             "static": true,
             "objc_name": "setWithFontFamily:",
@@ -4072,8 +4757,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(cm)reset",
-            "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC5resetyyFZ",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(cm)reset",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC5resetyyFZ",
             "moduleName": "PayUUPIBoltUIKit",
             "static": true,
             "declAttributes": [
@@ -4090,14 +4775,14 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "PayUFontFamily",
-                "printedName": "PayUUPIBoltUIKit.PayUFontFamily",
-                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily"
+                "name": "PayUUPIBoltFontFamily",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily"
               }
             ],
             "declKind": "Constructor",
-            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily(im)init",
-            "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyCACycfc",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily(im)init",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyCACycfc",
             "moduleName": "PayUUPIBoltUIKit",
             "overriding": true,
             "implicit": true,
@@ -4111,8 +4796,8 @@
           }
         ],
         "declKind": "Class",
-        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUFontFamily",
-        "mangledName": "$s16PayUUPIBoltUIKit0A11UFontFamilyC",
+        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily",
+        "mangledName": "$s16PayUUPIBoltUIKit0aB10FontFamilyC",
         "moduleName": "PayUUPIBoltUIKit",
         "declAttributes": [
           "AccessControl",
@@ -4546,6 +5231,123 @@
         "printedName": "PayUUPIBoltUIConfig",
         "children": [
           {
+            "kind": "Var",
+            "name": "uiCustomisation",
+            "printedName": "uiCustomisation",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUICustomisation?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltUICustomisation",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUICustomisation",
+                    "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIConfig(py)uiCustomisation",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB8UIConfigC15uiCustomisationAA0aB15UICustomisationCSgvp",
+            "moduleName": "PayUUPIBoltUIKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUICustomisation?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUUPIBoltUICustomisation",
+                        "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUICustomisation",
+                        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIConfig(im)uiCustomisation",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB8UIConfigC15uiCustomisationAA0aB15UICustomisationCSgvg",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUICustomisation?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUUPIBoltUICustomisation",
+                        "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUICustomisation",
+                        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIConfig(im)setUiCustomisation:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB8UIConfigC15uiCustomisationAA0aB15UICustomisationCSgvs",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16PayUUPIBoltUIKit0aB8UIConfigC15uiCustomisationAA0aB15UICustomisationCSgvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB8UIConfigC15uiCustomisationAA0aB15UICustomisationCSgvM",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init()",
@@ -4681,6 +5483,1268 @@
         "inheritsConvenienceInitializers": true,
         "superclassNames": [
           "PayUUPIBoltBaseKit.PayUUPIBoltBaseConfig",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PayUUPIBoltUICustomisation",
+        "printedName": "PayUUPIBoltUICustomisation",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "colorCustomisation",
+            "printedName": "colorCustomisation",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltUIColor",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIColor",
+                    "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(py)colorCustomisation",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC18colorCustomisationAA0aB7UIColorCSgvp",
+            "moduleName": "PayUUPIBoltUIKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIColor?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUUPIBoltUIColor",
+                        "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIColor",
+                        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(im)colorCustomisation",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC18colorCustomisationAA0aB7UIColorCSgvg",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIColor?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUUPIBoltUIColor",
+                        "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIColor",
+                        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(im)setColorCustomisation:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC18colorCustomisationAA0aB7UIColorCSgvs",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16PayUUPIBoltUIKit0aB15UICustomisationC18colorCustomisationAA0aB7UIColorCSgvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC18colorCustomisationAA0aB7UIColorCSgvM",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "buttonCustomisation",
+            "printedName": "buttonCustomisation",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIButton?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltUIButton",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIButton",
+                    "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(py)buttonCustomisation",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC19buttonCustomisationAA0aB8UIButtonCSgvp",
+            "moduleName": "PayUUPIBoltUIKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIButton?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUUPIBoltUIButton",
+                        "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIButton",
+                        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(im)buttonCustomisation",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC19buttonCustomisationAA0aB8UIButtonCSgvg",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIButton?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUUPIBoltUIButton",
+                        "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIButton",
+                        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(im)setButtonCustomisation:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC19buttonCustomisationAA0aB8UIButtonCSgvs",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16PayUUPIBoltUIKit0aB15UICustomisationC19buttonCustomisationAA0aB8UIButtonCSgvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC19buttonCustomisationAA0aB8UIButtonCSgvM",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "fontFamily",
+            "printedName": "fontFamily",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltFontFamily",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily",
+                    "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(py)fontFamily",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC10fontFamilyAA0ab4FontF0CSgvp",
+            "moduleName": "PayUUPIBoltUIKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUUPIBoltFontFamily",
+                        "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily",
+                        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(im)fontFamily",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC10fontFamilyAA0ab4FontF0CSgvg",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUUPIBoltFontFamily",
+                        "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily",
+                        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(im)setFontFamily:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC10fontFamilyAA0ab4FontF0CSgvs",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16PayUUPIBoltUIKit0aB15UICustomisationC10fontFamilyAA0ab4FontF0CSgvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC10fontFamilyAA0ab4FontF0CSgvM",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(colorCustomisation:buttonCustomisation:fontFamily:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltUICustomisation",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUICustomisation",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltUIColor",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIColor",
+                    "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIButton?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltUIButton",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIButton",
+                    "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltFontFamily",
+                    "printedName": "PayUUPIBoltUIKit.PayUUPIBoltFontFamily",
+                    "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltFontFamily"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(im)initWithColorCustomisation:buttonCustomisation:fontFamily:",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC18colorCustomisation06buttonF010fontFamilyAcA0aB7UIColorCSg_AA0aB8UIButtonCSgAA0ab4FontI0CSgtcfc",
+            "moduleName": "PayUUPIBoltUIKit",
+            "objc_name": "initWithColorCustomisation:buttonCustomisation:fontFamily:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltUICustomisation",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUICustomisation",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation(im)init",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationCACycfc",
+            "moduleName": "PayUUPIBoltUIKit",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUICustomisation",
+        "mangledName": "$s16PayUUPIBoltUIKit0aB15UICustomisationC",
+        "moduleName": "PayUUPIBoltUIKit",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PayUUPIBoltUIColor",
+        "printedName": "PayUUPIBoltUIColor",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "primaryColor",
+            "printedName": "primaryColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor(py)primaryColor",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorC12primaryColorSo0D0Cvp",
+            "moduleName": "PayUUPIBoltUIKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor(im)primaryColor",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorC12primaryColorSo0D0Cvg",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor(im)setPrimaryColor:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorC12primaryColorSo0D0Cvs",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16PayUUPIBoltUIKit0aB7UIColorC12primaryColorSo0D0CvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorC12primaryColorSo0D0CvM",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "secondaryColor",
+            "printedName": "secondaryColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor(py)secondaryColor",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorC14secondaryColorSo0D0Cvp",
+            "moduleName": "PayUUPIBoltUIKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor(im)secondaryColor",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorC14secondaryColorSo0D0Cvg",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor(im)setSecondaryColor:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorC14secondaryColorSo0D0Cvs",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16PayUUPIBoltUIKit0aB7UIColorC14secondaryColorSo0D0CvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorC14secondaryColorSo0D0CvM",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(primaryColor:secondaryColor:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltUIColor",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIColor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor(im)initWithPrimaryColor:secondaryColor:",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorC12primaryColor09secondaryF0ACSo0D0C_AGtcfc",
+            "moduleName": "PayUUPIBoltUIKit",
+            "objc_name": "initWithPrimaryColor:secondaryColor:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltUIColor",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIColor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor(im)init",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorCACycfc",
+            "moduleName": "PayUUPIBoltUIKit",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor",
+        "mangledName": "$s16PayUUPIBoltUIKit0aB7UIColorC",
+        "moduleName": "PayUUPIBoltUIKit",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PayUUPIBoltUIButton",
+        "printedName": "PayUUPIBoltUIButton",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "cornerRadius",
+            "printedName": "cornerRadius",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton(py)cornerRadius",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC12cornerRadius12CoreGraphics7CGFloatVvp",
+            "moduleName": "PayUUPIBoltUIKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton(im)cornerRadius",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC12cornerRadius12CoreGraphics7CGFloatVvg",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton(im)setCornerRadius:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC12cornerRadius12CoreGraphics7CGFloatVvs",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16PayUUPIBoltUIKit0aB8UIButtonC12cornerRadius14CoreFoundation7CGFloatVvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC12cornerRadius12CoreGraphics7CGFloatVvM",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "textColor",
+            "printedName": "textColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton(py)textColor",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC9textColorSo7UIColorCSgvp",
+            "moduleName": "PayUUPIBoltUIKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIColor?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIColor",
+                        "printedName": "UIKit.UIColor",
+                        "usr": "c:objc(cs)UIColor"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton(im)textColor",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC9textColorSo7UIColorCSgvg",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIColor?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIColor",
+                        "printedName": "UIKit.UIColor",
+                        "usr": "c:objc(cs)UIColor"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton(im)setTextColor:",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC9textColorSo7UIColorCSgvs",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16PayUUPIBoltUIKit0aB8UIButtonC9textColorSo7UIColorCSgvM",
+                "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC9textColorSo7UIColorCSgvM",
+                "moduleName": "PayUUPIBoltUIKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(cornerRadius:textColor:primaryColor:secondaryColor:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltUIButton",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIButton",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "hasDefaultArg": true,
+                "usr": "s:14CoreFoundation7CGFloatV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton(im)initWithCornerRadius:textColor:primaryColor:secondaryColor:",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC12cornerRadius9textColor07primaryH009secondaryH0AC12CoreGraphics7CGFloatV_So7UIColorCSgA2Mtcfc",
+            "moduleName": "PayUUPIBoltUIKit",
+            "objc_name": "initWithCornerRadius:textColor:primaryColor:secondaryColor:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(primaryColor:secondaryColor:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltUIButton",
+                "printedName": "PayUUPIBoltUIKit.PayUUPIBoltUIButton",
+                "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton(im)initWithPrimaryColor:secondaryColor:",
+            "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC12primaryColor09secondaryF0ACSo7UIColorC_AGtcfc",
+            "moduleName": "PayUUPIBoltUIKit",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithPrimaryColor:secondaryColor:",
+            "declAttributes": [
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIButton",
+        "mangledName": "$s16PayUUPIBoltUIKit0aB8UIButtonC",
+        "moduleName": "PayUUPIBoltUIKit",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:@M@PayUUPIBoltUIKit@objc(cs)PayUUPIBoltUIColor",
+        "superclassNames": [
+          "PayUUPIBoltUIKit.PayUUPIBoltUIColor",
           "ObjectiveC.NSObject"
         ],
         "conformances": [
@@ -5680,9 +7744,93 @@
       "value": "\"deregisterUPI\""
     },
     {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 551,
+      "length": 17,
+      "value": "\"uiCustomisation\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 616,
+      "length": 20,
+      "value": "\"colorCustomisation\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 685,
+      "length": 21,
+      "value": "\"buttonCustomisation\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 746,
+      "length": 12,
+      "value": "\"fontFamily\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 801,
+      "length": 14,
+      "value": "\"primaryColor\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 859,
+      "length": 16,
+      "value": "\"secondaryColor\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 914,
+      "length": 11,
+      "value": "\"textColor\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 967,
+      "length": 14,
+      "value": "\"cornerRadius\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 1019,
+      "length": 9,
+      "value": "\"regular\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 1064,
+      "length": 8,
+      "value": "\"medium\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 1110,
+      "length": 10,
+      "value": "\"semibold\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/HybridFiles\/PayUUPIBoltUIHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 1154,
+      "length": 6,
+      "value": "\"bold\""
+    },
+    {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/Management\/View\/Cells\/ManageAccountCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 4848,
+      "offset": 4811,
       "length": 4,
       "value": "true"
     },
@@ -5748,6 +7896,27 @@
       "offset": 1934,
       "length": 4,
       "value": "true"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/UI Utilities\/UI Components\/BaseButton.swift",
+      "kind": "BooleanLiteral",
+      "offset": 260,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/UI Utilities\/Theme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 145,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/UI Utilities\/Theme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 208,
+      "length": 2,
+      "value": "16"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/Splash\/ViewModel\/SplashVM.swift",
@@ -6109,21 +8278,21 @@
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/UI Utilities\/CustomViews\/ToastView.swift",
       "kind": "BooleanLiteral",
-      "offset": 774,
+      "offset": 786,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/UI Utilities\/CustomViews\/ToastView.swift",
       "kind": "StringLiteral",
-      "offset": 918,
+      "offset": 930,
       "length": 3,
       "value": "\"X\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/UI Utilities\/CustomViews\/ToastView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1036,
+      "offset": 1048,
       "length": 5,
       "value": "false"
     },
@@ -7908,7 +10077,7 @@
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/UI Utilities\/ScreenProtector.swift",
       "kind": "BooleanLiteral",
-      "offset": 4731,
+      "offset": 4754,
       "length": 5,
       "value": "false"
     },
@@ -8748,14 +10917,14 @@
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/Event Handler\/EventManager.swift",
       "kind": "StringLiteral",
-      "offset": 4656,
+      "offset": 4610,
       "length": 14,
       "value": "\"WR7-R6W-646Z\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/Event Handler\/EventManager.swift",
       "kind": "StringLiteral",
-      "offset": 4700,
+      "offset": 4654,
       "length": 14,
       "value": "\"IOQ-IIE-OAUL\""
     },
@@ -8779,6 +10948,20 @@
       "offset": 294,
       "length": 2,
       "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/PayUUPIBoltUIConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1323,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Public Files\/PayUUPIBoltUIConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1422,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltUIKit\/PayUUPIBoltUIKit\/Internal Files\/BaseVM.swift",
