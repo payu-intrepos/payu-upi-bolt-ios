@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.3 effective-5.10 (swiftlang-6.3.0.123.5 clang-2100.0.123.102)
-// swift-module-flags: -target arm64-apple-ios13.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltBaseKit
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3
+// swift-compiler-version: Apple Swift version 6.3.3 effective-5.10 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
+// swift-module-flags: -target arm64-apple-ios17.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUUPIBoltBaseKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.3
 import Foundation
 @_exported import PayUUPIBoltBaseKit
 import Swift
@@ -33,6 +33,52 @@ import _SwiftConcurrencyShims
   @objc public var orgTxnId: Swift.String?
   @objc public var rrn: Swift.String?
   @objc public var userMsg: Swift.String?
+  @objc override dynamic public init()
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+  required public init(from decoder: any Swift.Decoder) throws
+}
+@_inheritsConvenienceInitializers @objc public class PayUUPIBoltCreateUPILite : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var status: Swift.String?
+  @objc public var liteAccount: PayUUPIBoltBaseKit.PayUUPILiteAccountAddrType?
+  @objc public var paramsList: PayUUPIBoltBaseKit.PayUUPILiteParamsList?
+  @objc public var xmlResponse: Swift.String?
+  @objc public var upiLiteAccount: PayUUPIBoltBaseKit.PayUUPILiteAccount?
+  @objc public var error: Swift.Bool
+  @objc public var userMessage: Swift.String?
+  @objc override dynamic public init()
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+  required public init(from decoder: any Swift.Decoder) throws
+}
+@_inheritsConvenienceInitializers @objc public class PayUUPILiteAccountAddrType : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var addrType: Swift.String?
+  @objc override dynamic public init()
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+  required public init(from decoder: any Swift.Decoder) throws
+}
+@_inheritsConvenienceInitializers @objc public class PayUUPILiteParamsList : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var param: [PayUUPIBoltBaseKit.PayUUPILiteParam]?
+  @objc override dynamic public init()
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+  required public init(from decoder: any Swift.Decoder) throws
+}
+@_inheritsConvenienceInitializers @objc public class PayUUPILiteParam : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var code: Swift.String?
+  @objc public var owner: Swift.String?
+  @objc override dynamic public init()
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+  required public init(from decoder: any Swift.Decoder) throws
+}
+@_inheritsConvenienceInitializers @objc public class PayUUPILiteAccount : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var liteAccountId: Swift.String?
+  @objc public var accountNumber: Swift.String?
+  @objc public var type: Swift.String?
+  @objc public var parentId: Swift.String?
+  @objc public var status: Swift.String?
   @objc override dynamic public init()
   @objc deinit
   public func encode(to encoder: any Swift.Encoder) throws
@@ -91,6 +137,24 @@ import _SwiftConcurrencyShims
   public func encode(to encoder: any Swift.Encoder) throws
   required public init(from decoder: any Swift.Decoder) throws
 }
+@_inheritsConvenienceInitializers @objc public class PayUUPIBoltBioAuthEligibilityCheck : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var bioAuthConsent: Swift.String?
+  @objc public var accounts: [PayUUPIBoltBaseKit.PayUUPIBoltBioAuthEligibilityAccount]?
+  @objc public var error: Swift.Bool
+  @objc public var userMessage: Swift.String?
+  @objc override dynamic public init()
+  required public init(from decoder: any Swift.Decoder) throws
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+@_inheritsConvenienceInitializers @objc public class PayUUPIBoltBioAuthEligibilityAccount : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var accountId: Swift.String?
+  @objc public var isBioAuthSupported: Swift.Bool
+  @objc override dynamic public init()
+  required public init(from decoder: any Swift.Decoder) throws
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+}
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltCheckVpaDetail : ObjectiveC.NSObject, Swift.Codable {
   @objc public var status: Swift.String?
   @objc public var statusDesc: Swift.String?
@@ -139,9 +203,22 @@ import _SwiftConcurrencyShims
   @objc public var clientId: Swift.String
   @objc public var isProduction: Swift.Bool
   @objc public var isProtectedScreen: Swift.Bool
+  @objc public var isUPILiteEnabled: Swift.Bool
+  @objc public var isUPIBiometricEnabled: Swift.Bool
   @objc override dynamic public init()
   @objc public init(merchantName: Swift.String, merchantKey: Swift.String, phone: Swift.String, email: Swift.String, refId: Swift.String, pluginTypes: [Swift.String], excludedBanksIINs: [Swift.String] = [], clientId: Swift.String = "", isProduction: Swift.Bool)
   @objc deinit
+}
+@_inheritsConvenienceInitializers @objc public class PayUUPIBoltSyncUPILite : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var status: Swift.String?
+  @objc public var statusDesc: Swift.String?
+  @objc public var statusCode: Swift.String?
+  @objc public var liteAccountId: Swift.String?
+  @objc public var syncData: Swift.String?
+  @objc override dynamic public init()
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+  required public init(from decoder: any Swift.Decoder) throws
 }
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltVerifyServerGenId : ObjectiveC.NSObject, Swift.Codable {
   @objc public var status: Swift.String?
@@ -209,6 +286,10 @@ public typealias PayUUPIBoltCallBack = (_ response: PayUUPIBoltBaseKit.PayUUPIBo
   @objc public var intlAccFlag: Swift.String?
   @objc public var virtualAddress: Swift.String?
   @objc public var iin: Swift.String?
+  @objc public var parentId: Swift.String?
+  @objc public var parentMaskedAccNumber: Swift.String?
+  @objc public var liteAccount: Swift.Bool
+  @objc public var isBioAuthSupported: Swift.Bool
   @objc override dynamic public init()
   @objc deinit
   public func encode(to encoder: any Swift.Encoder) throws
@@ -413,6 +494,28 @@ public typealias PayUUPIBoltRetryGenerationCompletion = (_ bool: Swift.Bool) -> 
   public func encode(to encoder: any Swift.Encoder) throws
   required public init(from decoder: any Swift.Decoder) throws
 }
+@objc public class PayUUPIBoltSyncUPILiteRequest : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var accountId: Swift.String
+  @objc public var action: Swift.String?
+  @objc public init(accountId: Swift.String, action: Swift.String?)
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+  required public init(from decoder: any Swift.Decoder) throws
+}
+@_inheritsConvenienceInitializers @objc public class PayUUPIBoltBioAuthStatusUpdate : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var accountId: Swift.String?
+  @objc public var customerId: Swift.String?
+  @objc public var status: Swift.String?
+  @objc public var endDate: Swift.String?
+  @objc public var upiRequestId: Swift.String?
+  @objc public var action: Swift.String?
+  @objc public var error: Swift.Bool
+  @objc public var userMessage: Swift.String?
+  @objc override dynamic public init()
+  required public init(from decoder: any Swift.Decoder) throws
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+}
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltDisputeType : ObjectiveC.NSObject, Swift.Codable {
   @objc public var reasonCode: Swift.String?
   @objc public var reasonDesc: Swift.String?
@@ -479,11 +582,19 @@ public typealias PayUUPIBoltRetryGenerationCompletion = (_ bool: Swift.Bool) -> 
   @objc public var baltime: Swift.String?
   @objc public var intlAccFlag: Swift.String?
   @objc public var preferredFlag: Swift.String?
-  @objc public func copy(with zone: ObjectiveC.NSZone? = nil) -> Any
+  @objc public var liteAccount: Swift.Bool
+  @objc public var liteAccountNo: Swift.String?
+  @objc public var liteAccountId: Swift.String?
+  @objc public var parentId: Swift.String?
+  @objc public var parentMaskedAccNumber: Swift.String?
+  @objc public var isBioAuthSupported: Swift.Bool
+  @objc public var isBioAuthEnabled: Swift.Bool
+  @objc public var bioAuthRef: Swift.String?
   @objc override dynamic public init()
+  required public init(from decoder: any Swift.Decoder) throws
+  @objc public func copy(with zone: ObjectiveC.NSZone? = nil) -> Any
   @objc deinit
   public func encode(to encoder: any Swift.Encoder) throws
-  required public init(from decoder: any Swift.Decoder) throws
 }
 @_inheritsConvenienceInitializers @objc public class PayUUPIBoltPayeeAccountDetail : ObjectiveC.NSObject, Swift.Codable {
   @objc public var name: Swift.String?
@@ -519,6 +630,7 @@ public typealias PayUUPIBoltRetryGenerationCompletion = (_ bool: Swift.Bool) -> 
   @objc public var refId: Swift.String?
   @objc public var prRespCode: Swift.String?
   @objc public var requestInfo: PayUUPIBoltBaseKit.PayUUPIBoltRequestInfo?
+  @objc public var riskParams: Swift.String?
   required public init(from decoder: any Swift.Decoder) throws
   @objc deinit
   public func encode(to encoder: any Swift.Encoder) throws

@@ -2798,6 +2798,112 @@
               },
               {
                 "kind": "Var",
+                "name": "isUPILiteEnabled",
+                "printedName": "isUPILiteEnabled",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:14PayUUPIBoltKit0aB15HybridConstantsC12PaymentParamC16isUPILiteEnabledSSvpZ",
+                "mangledName": "$s14PayUUPIBoltKit0aB15HybridConstantsC12PaymentParamC16isUPILiteEnabledSSvpZ",
+                "moduleName": "PayUUPIBoltKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:14PayUUPIBoltKit0aB15HybridConstantsC12PaymentParamC16isUPILiteEnabledSSvgZ",
+                    "mangledName": "$s14PayUUPIBoltKit0aB15HybridConstantsC12PaymentParamC16isUPILiteEnabledSSvgZ",
+                    "moduleName": "PayUUPIBoltKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "isUPIBiometricEnabled",
+                "printedName": "isUPIBiometricEnabled",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:14PayUUPIBoltKit0aB15HybridConstantsC12PaymentParamC21isUPIBiometricEnabledSSvpZ",
+                "mangledName": "$s14PayUUPIBoltKit0aB15HybridConstantsC12PaymentParamC21isUPIBiometricEnabledSSvpZ",
+                "moduleName": "PayUUPIBoltKit",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "ObjC"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:14PayUUPIBoltKit0aB15HybridConstantsC12PaymentParamC21isUPIBiometricEnabledSSvgZ",
+                    "mangledName": "$s14PayUUPIBoltKit0aB15HybridConstantsC12PaymentParamC21isUPIBiometricEnabledSSvgZ",
+                    "moduleName": "PayUUPIBoltKit",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final",
+                      "ObjC"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
                 "name": "clientId",
                 "printedName": "clientId",
                 "children": [
@@ -8606,6 +8712,456 @@
             "funcSelfKind": "NonMutating"
           },
           {
+            "kind": "Function",
+            "name": "registerUPILite",
+            "printedName": "registerUPILite(parentVC:accountDetail:paymentParams:callback:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltAccountDetail",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltPaymentParams",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltPaymentParams",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltPaymentParams"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUUPIBoltBaseKit.PayUUPIBoltResponse) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltResponse",
+                    "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltResponse",
+                    "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltResponse"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltKit@objc(cs)PayUUPIBoltInterface(im)registerUPILiteWithParentVC:accountDetail:paymentParams:callback:",
+            "mangledName": "$s14PayUUPIBoltKit0aB9InterfaceC15registerUPILite8parentVC13accountDetail13paymentParams8callbackySo16UIViewControllerC_0ab4BaseC00ab7AccountJ0CAK0ab7PaymentL0CyAK0aB8ResponseCctF",
+            "moduleName": "PayUUPIBoltKit",
+            "objc_name": "registerUPILiteWithParentVC:accountDetail:paymentParams:callback:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "upiLiteTransaction",
+            "printedName": "upiLiteTransaction(parentVC:paymentParams:callback:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltPaymentParams",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltPaymentParams",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltPaymentParams"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUUPIBoltBaseKit.PayUUPIBoltResponse) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltResponse",
+                    "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltResponse",
+                    "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltResponse"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltKit@objc(cs)PayUUPIBoltInterface(im)upiLiteTransactionWithParentVC:paymentParams:callback:",
+            "mangledName": "$s14PayUUPIBoltKit0aB9InterfaceC18upiLiteTransaction8parentVC13paymentParams8callbackySo16UIViewControllerC_0ab4BaseC00ab7PaymentK0CyAJ0aB8ResponseCctF",
+            "moduleName": "PayUUPIBoltKit",
+            "objc_name": "upiLiteTransactionWithParentVC:paymentParams:callback:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "syncUPILite",
+            "printedName": "syncUPILite(action:accountDetail:callback:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltAccountDetail",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUUPIBoltBaseKit.PayUUPIBoltResponse) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltResponse",
+                    "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltResponse",
+                    "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltResponse"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltKit@objc(cs)PayUUPIBoltInterface(im)syncUPILiteWithAction:accountDetail:callback:",
+            "mangledName": "$s14PayUUPIBoltKit0aB9InterfaceC11syncUPILite6action13accountDetail8callbackySSSg_0ab4BaseC00ab7AccountI0CyAI0aB8ResponseCctF",
+            "moduleName": "PayUUPIBoltKit",
+            "objc_name": "syncUPILiteWithAction:accountDetail:callback:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isUPILiteRegistered",
+            "printedName": "isUPILiteRegistered(accountId:callback:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUUPIBoltBaseKit.PayUUPIBoltResponse) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltResponse",
+                    "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltResponse",
+                    "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltResponse"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltKit@objc(cs)PayUUPIBoltInterface(im)isUPILiteRegisteredWithAccountId:callback:",
+            "mangledName": "$s14PayUUPIBoltKit0aB9InterfaceC19isUPILiteRegistered9accountId8callbackySS_y0ab4BaseC00aB8ResponseCctF",
+            "moduleName": "PayUUPIBoltKit",
+            "objc_name": "isUPILiteRegisteredWithAccountId:callback:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isUPILiteSupported",
+            "printedName": "isUPILiteSupported()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltKit@objc(cs)PayUUPIBoltInterface(im)isUPILiteSupported",
+            "mangledName": "$s14PayUUPIBoltKit0aB9InterfaceC18isUPILiteSupportedSbyF",
+            "moduleName": "PayUUPIBoltKit",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isBioAuthRegistered",
+            "printedName": "isBioAuthRegistered()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltKit@objc(cs)PayUUPIBoltInterface(im)isBioAuthRegistered",
+            "mangledName": "$s14PayUUPIBoltKit0aB9InterfaceC19isBioAuthRegisteredSbyF",
+            "moduleName": "PayUUPIBoltKit",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getUPILiteBalance",
+            "printedName": "getUPILiteBalance(accountDetail:callback:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltAccountDetail",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUUPIBoltBaseKit.PayUUPIBoltResponse) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltResponse",
+                    "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltResponse",
+                    "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltResponse"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltKit@objc(cs)PayUUPIBoltInterface(im)getUPILiteBalanceWithAccountDetail:callback:",
+            "mangledName": "$s14PayUUPIBoltKit0aB9InterfaceC17getUPILiteBalance13accountDetail8callbacky0ab4BaseC00ab7AccountI0C_yAG0aB8ResponseCctF",
+            "moduleName": "PayUUPIBoltKit",
+            "objc_name": "getUPILiteBalanceWithAccountDetail:callback:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "enableBioAuth",
+            "printedName": "enableBioAuth(parentVC:accountDetail:callback:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltAccountDetail",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUUPIBoltBaseKit.PayUUPIBoltResponse) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltResponse",
+                    "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltResponse",
+                    "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltResponse"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltKit@objc(cs)PayUUPIBoltInterface(im)enableBioAuthWithParentVC:accountDetail:callback:",
+            "mangledName": "$s14PayUUPIBoltKit0aB9InterfaceC13enableBioAuth8parentVC13accountDetail8callbackySo16UIViewControllerC_0ab4BaseC00ab7AccountK0CyAJ0aB8ResponseCctF",
+            "moduleName": "PayUUPIBoltKit",
+            "objc_name": "enableBioAuthWithParentVC:accountDetail:callback:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "disableBioAuth",
+            "printedName": "disableBioAuth(accountDetail:callback:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltAccountDetail",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUUPIBoltBaseKit.PayUUPIBoltResponse) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltResponse",
+                    "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltResponse",
+                    "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltResponse"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltKit@objc(cs)PayUUPIBoltInterface(im)disableBioAuthWithAccountDetail:callback:",
+            "mangledName": "$s14PayUUPIBoltKit0aB9InterfaceC14disableBioAuth13accountDetail8callbacky0ab4BaseC00ab7AccountI0C_yAG0aB8ResponseCctF",
+            "moduleName": "PayUUPIBoltKit",
+            "objc_name": "disableBioAuthWithAccountDetail:callback:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "checkBioAuthEligibility",
+            "printedName": "checkBioAuthEligibility(accountDetail:callback:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUUPIBoltAccountDetail",
+                "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltAccountDetail",
+                "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltAccountDetail"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUUPIBoltBaseKit.PayUUPIBoltResponse) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUUPIBoltResponse",
+                    "printedName": "PayUUPIBoltBaseKit.PayUUPIBoltResponse",
+                    "usr": "c:@M@PayUUPIBoltBaseKit@objc(cs)PayUUPIBoltResponse"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUUPIBoltKit@objc(cs)PayUUPIBoltInterface(im)checkBioAuthEligibilityWithAccountDetail:callback:",
+            "mangledName": "$s14PayUUPIBoltKit0aB9InterfaceC23checkBioAuthEligibility13accountDetail8callbacky0ab4BaseC00ab7AccountJ0C_yAG0aB8ResponseCctF",
+            "moduleName": "PayUUPIBoltKit",
+            "objc_name": "checkBioAuthEligibilityWithAccountDetail:callback:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init()",
@@ -9314,147 +9870,161 @@
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2864,
+      "offset": 2872,
+      "length": 18,
+      "value": "\"isUPILiteEnabled\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 2941,
+      "length": 23,
+      "value": "\"isUPIBiometricEnabled\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 3002,
       "length": 10,
       "value": "\"clientId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2918,
+      "offset": 3056,
       "length": 16,
       "value": "\"userCredential\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2969,
+      "offset": 3107,
       "length": 7,
       "value": "\"txnId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3020,
+      "offset": 3158,
       "length": 16,
       "value": "\"initiationMode\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3081,
+      "offset": 3219,
       "length": 17,
       "value": "\"additionalParam\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3135,
+      "offset": 3273,
       "length": 9,
       "value": "\"purpose\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3192,
+      "offset": 3330,
       "length": 20,
       "value": "\"beneficiaryDetails\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3255,
+      "offset": 3393,
       "length": 15,
       "value": "\"accountNumber\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3304,
+      "offset": 3442,
       "length": 6,
       "value": "\"ifsc\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3401,
+      "offset": 3539,
       "length": 6,
       "value": "\"udf1\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3445,
+      "offset": 3583,
       "length": 6,
       "value": "\"udf2\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3489,
+      "offset": 3627,
       "length": 6,
       "value": "\"udf3\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3533,
+      "offset": 3671,
       "length": 6,
       "value": "\"udf4\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3577,
+      "offset": 3715,
       "length": 6,
       "value": "\"udf5\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3621,
+      "offset": 3759,
       "length": 6,
       "value": "\"udf6\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 5733,
+      "offset": 6183,
       "length": 4,
       "value": "2000"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 5751,
+      "offset": 6201,
       "length": 12,
       "value": "2001"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 5777,
+      "offset": 6227,
       "length": 18,
       "value": "2002"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 5809,
+      "offset": 6259,
       "length": 18,
       "value": "2003"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 5841,
+      "offset": 6291,
       "length": 17,
       "value": "2004"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Public Files\/HybridFiles\/PayUUPIBoltHybridUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 5872,
+      "offset": 6322,
       "length": 17,
       "value": "2005"
     },
@@ -9496,7 +10066,7 @@
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Event Handler\/KibanaHandler.swift",
       "kind": "BooleanLiteral",
-      "offset": 1041,
+      "offset": 995,
       "length": 4,
       "value": "true"
     },
@@ -9874,1715 +10444,1764 @@
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4964,
+      "offset": 3201,
+      "length": 6,
+      "value": "\"2000\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 3248,
+      "length": 6,
+      "value": "\"5000\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 5053,
       "length": 5,
       "value": "\"UPI\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5027,
+      "offset": 5116,
       "length": 9,
       "value": "\"pending\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5085,
+      "offset": 5174,
       "length": 5,
       "value": "\"tid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5125,
+      "offset": 5214,
       "length": 15,
       "value": "\"instrument_id\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5177,
+      "offset": 5266,
       "length": 17,
       "value": "\"instrument_type\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5227,
+      "offset": 5316,
       "length": 13,
       "value": "\"device_type\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5266,
+      "offset": 5355,
       "length": 5,
       "value": "\"key\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5301,
+      "offset": 5390,
       "length": 9,
       "value": "\"command\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5343,
+      "offset": 5432,
       "length": 12,
       "value": "\"bankHandle\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5382,
+      "offset": 5479,
+      "length": 14,
+      "value": "\"accountOrder\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 5526,
+      "length": 12,
+      "value": "\"consentURL\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 5574,
+      "length": 15,
+      "value": "\"liteMinAmount\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 5630,
+      "length": 20,
+      "value": "\"bioMetricMinAmount\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 5677,
       "length": 6,
       "value": "\"hash\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5415,
+      "offset": 5710,
       "length": 6,
       "value": "\"var1\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5448,
+      "offset": 5743,
       "length": 6,
       "value": "\"var2\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5481,
+      "offset": 5776,
       "length": 6,
       "value": "\"var3\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5514,
+      "offset": 5809,
       "length": 6,
       "value": "\"var4\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5547,
+      "offset": 5842,
       "length": 6,
       "value": "\"var5\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5587,
+      "offset": 5882,
       "length": 13,
       "value": "\"referenceId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5627,
+      "offset": 5922,
       "length": 6,
       "value": "\"date\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5669,
+      "offset": 5964,
       "length": 15,
       "value": "\"authorization\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5713,
+      "offset": 6008,
       "length": 8,
       "value": "\"amount\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5749,
+      "offset": 6044,
       "length": 7,
       "value": "\"txnid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5784,
+      "offset": 6079,
       "length": 7,
       "value": "\"token\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5820,
+      "offset": 6115,
       "length": 8,
       "value": "\"action\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5864,
+      "offset": 6159,
       "length": 16,
       "value": "\"failure_reason\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5908,
+      "offset": 6203,
       "length": 7,
       "value": "\"txnId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5950,
+      "offset": 6245,
       "length": 14,
       "value": "\"errorMessage\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5993,
+      "offset": 6288,
       "length": 8,
       "value": "\"status\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6030,
+      "offset": 6325,
       "length": 8,
       "value": "\"result\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6065,
+      "offset": 6360,
       "length": 6,
       "value": "\"data\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6107,
+      "offset": 6402,
       "length": 15,
       "value": "\"merchChecksum\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6152,
+      "offset": 6447,
       "length": 9,
       "value": "\"merchId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6195,
+      "offset": 6490,
       "length": 13,
       "value": "\"merchChanId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6244,
+      "offset": 6539,
       "length": 15,
       "value": "\"submerchantid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6291,
+      "offset": 6586,
       "length": 11,
       "value": "\"unqCustId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6333,
+      "offset": 6628,
       "length": 10,
       "value": "\"mobileNo\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6374,
+      "offset": 6669,
       "length": 10,
       "value": "\"deviceid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6417,
+      "offset": 6712,
       "length": 12,
       "value": "\"deviceInfo\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6457,
+      "offset": 6752,
       "length": 7,
       "value": "\"appid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6495,
+      "offset": 6790,
       "length": 10,
       "value": "\"custname\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6545,
+      "offset": 6840,
       "length": 19,
       "value": "\"merchantauthtoken\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6596,
+      "offset": 6891,
       "length": 10,
       "value": "\"unqTxnId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6638,
+      "offset": 6933,
       "length": 11,
       "value": "\"timestamp\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6679,
+      "offset": 6974,
       "length": 9,
       "value": "\"mcccode\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6718,
+      "offset": 7013,
       "length": 9,
       "value": "\"emailId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6762,
+      "offset": 7057,
       "length": 14,
       "value": "\"mobileNumber\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6801,
+      "offset": 7096,
       "length": 4,
       "value": "\"pg\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6832,
+      "offset": 7127,
       "length": 6,
       "value": "\"mode\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6866,
+      "offset": 7161,
       "length": 7,
       "value": "\"email\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6901,
+      "offset": 7196,
       "length": 7,
       "value": "\"phone\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6940,
+      "offset": 7235,
       "length": 11,
       "value": "\"pluginKey\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6985,
+      "offset": 7280,
       "length": 14,
       "value": "\"Content-Type\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7035,
+      "offset": 7330,
       "length": 12,
       "value": "\"app bundle\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7100,
+      "offset": 7377,
+      "length": 14,
+      "value": "\"syncRequired\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 7444,
       "length": 4,
       "value": "\"id\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7129,
+      "offset": 7473,
       "length": 4,
       "value": "\"pg\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7164,
+      "offset": 7508,
       "length": 10,
       "value": "\"bankcode\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7208,
+      "offset": 7552,
       "length": 14,
       "value": "\"sdk_platform\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7248,
+      "offset": 7592,
       "length": 5,
       "value": "\"key\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7281,
+      "offset": 7625,
       "length": 7,
       "value": "\"txnid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7317,
+      "offset": 7661,
       "length": 8,
       "value": "\"amount\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7359,
+      "offset": 7703,
       "length": 13,
       "value": "\"productinfo\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7404,
+      "offset": 7748,
       "length": 11,
       "value": "\"firstname\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7443,
+      "offset": 7787,
       "length": 7,
       "value": "\"email\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7478,
+      "offset": 7822,
       "length": 7,
       "value": "\"phone\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7512,
+      "offset": 7856,
       "length": 6,
       "value": "\"surl\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7545,
+      "offset": 7889,
       "length": 6,
       "value": "\"furl\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7578,
+      "offset": 7922,
       "length": 6,
       "value": "\"hash\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7617,
+      "offset": 7961,
       "length": 13,
       "value": "\"device_type\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7667,
+      "offset": 8011,
       "length": 17,
       "value": "\"instrument_type\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7719,
+      "offset": 8063,
       "length": 15,
       "value": "\"instrument_id\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7767,
+      "offset": 8111,
       "length": 14,
       "value": "\"txn_s2s_flow\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7813,
+      "offset": 8157,
       "length": 12,
       "value": "\"user_token\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7852,
+      "offset": 8196,
       "length": 6,
       "value": "\"udf1\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7885,
+      "offset": 8229,
       "length": 6,
       "value": "\"udf2\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7918,
+      "offset": 8262,
       "length": 6,
       "value": "\"udf3\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7951,
+      "offset": 8295,
       "length": 6,
       "value": "\"udf4\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7984,
+      "offset": 8328,
       "length": 6,
       "value": "\"udf5\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8017,
+      "offset": 8361,
       "length": 6,
       "value": "\"udf6\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8057,
+      "offset": 8401,
       "length": 13,
       "value": "\"payUSdkName\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8107,
+      "offset": 8451,
       "length": 16,
       "value": "\"payUSdkVersion\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8154,
+      "offset": 8498,
       "length": 10,
       "value": "\"platform\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8191,
+      "offset": 8535,
       "length": 6,
       "value": "\"name\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8224,
+      "offset": 8568,
       "length": 6,
       "value": "\"pgId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8260,
+      "offset": 8604,
       "length": 9,
       "value": "\"version\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8295,
+      "offset": 8639,
       "length": 5,
       "value": "\"iin\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8327,
+      "offset": 8671,
       "length": 6,
       "value": "\"ifsc\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8360,
+      "offset": 8704,
       "length": 6,
       "value": "\"logo\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8397,
+      "offset": 8741,
       "length": 10,
       "value": "\"accounts\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8438,
+      "offset": 8782,
       "length": 10,
       "value": "\"bankName\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8483,
+      "offset": 8827,
       "length": 14,
       "value": "\"atmpinFormat\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8532,
+      "offset": 8876,
       "length": 14,
       "value": "\"atmpinlength\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8573,
+      "offset": 8917,
       "length": 6,
       "value": "\"aeba\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8607,
+      "offset": 8951,
       "length": 7,
       "value": "\"mbeba\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8649,
+      "offset": 8993,
       "length": 14,
       "value": "\"accRefNumber\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8701,
+      "offset": 9045,
       "length": 17,
       "value": "\"maskedAccnumber\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8745,
+      "offset": 9089,
       "length": 6,
       "value": "\"type\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8777,
+      "offset": 9121,
       "length": 5,
       "value": "\"vpa\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8814,
+      "offset": 9158,
       "length": 11,
       "value": "\"otpLength\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8855,
+      "offset": 9199,
       "length": 9,
       "value": "\"dLength\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8896,
+      "offset": 9240,
       "length": 11,
       "value": "\"otpFormat\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8935,
+      "offset": 9279,
       "length": 7,
       "value": "\"dType\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 8972,
+      "offset": 9316,
       "length": 9,
       "value": "\"balance\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9010,
+      "offset": 9354,
       "length": 8,
       "value": "\"bankId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9048,
+      "offset": 9392,
       "length": 9,
       "value": "\"balTime\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9084,
+      "offset": 9428,
       "length": 6,
       "value": "\"cmid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9125,
+      "offset": 9469,
       "length": 14,
       "value": "\"merchantType\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9167,
+      "offset": 9511,
       "length": 7,
       "value": "\"ptype\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9203,
+      "offset": 9547,
       "length": 8,
       "value": "\"tranid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9239,
+      "offset": 9583,
       "length": 7,
       "value": "\"refid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9277,
+      "offset": 9621,
       "length": 10,
       "value": "\"dateTime\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9322,
+      "offset": 9666,
       "length": 14,
       "value": "\"debitAccount\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9367,
+      "offset": 9711,
       "length": 10,
       "value": "\"debitVpa\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9413,
+      "offset": 9757,
       "length": 15,
       "value": "\"creditAccount\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9460,
+      "offset": 9804,
       "length": 11,
       "value": "\"creditVpa\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9508,
+      "offset": 9852,
       "length": 16,
       "value": "\"creditBankName\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9560,
+      "offset": 9904,
       "length": 15,
       "value": "\"debitBankName\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9603,
+      "offset": 9947,
       "length": 7,
       "value": "\"query\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9644,
+      "offset": 9988,
       "length": 13,
       "value": "\"queryStatus\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9689,
+      "offset": 10033,
       "length": 11,
       "value": "\"querydate\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9730,
+      "offset": 10074,
       "length": 9,
       "value": "\"queryid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9769,
+      "offset": 10113,
       "length": 9,
       "value": "\"remarks\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9816,
+      "offset": 10160,
       "length": 17,
       "value": "\"beneficiaryName\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9868,
+      "offset": 10212,
       "length": 14,
       "value": "\"mobilenumber\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9916,
+      "offset": 10260,
       "length": 13,
       "value": "\"initiatedby\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9959,
+      "offset": 10303,
       "length": 9,
       "value": "\"subtype\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 9997,
+      "offset": 10341,
       "length": 8,
       "value": "\"cardNo\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10031,
+      "offset": 10375,
       "length": 5,
       "value": "\"exp\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10067,
+      "offset": 10411,
       "length": 10,
       "value": "\"nickName\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10111,
+      "offset": 10455,
       "length": 13,
       "value": "\"merchantvpa\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10157,
+      "offset": 10501,
       "length": 12,
       "value": "\"merchantid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10205,
+      "offset": 10549,
       "length": 15,
       "value": "\"submerchantid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10260,
+      "offset": 10604,
       "length": 19,
       "value": "\"merchantchannelid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10310,
+      "offset": 10654,
       "length": 10,
       "value": "\"trantype\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10350,
+      "offset": 10694,
       "length": 9,
       "value": "\"orderId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10388,
+      "offset": 10732,
       "length": 8,
       "value": "\"refUrl\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10433,
+      "offset": 10777,
       "length": 16,
       "value": "\"merchatntTxnId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10483,
+      "offset": 10827,
       "length": 13,
       "value": "\"refCategory\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10527,
+      "offset": 10871,
       "length": 10,
       "value": "\"initmode\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10567,
+      "offset": 10911,
       "length": 9,
       "value": "\"purpose\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10612,
+      "offset": 10956,
       "length": 15,
       "value": "\"ValQrResponse\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10653,
+      "offset": 10997,
       "length": 5,
       "value": "\"mcc\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10691,
+      "offset": 11035,
       "length": 12,
       "value": "\"customerId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10730,
+      "offset": 11074,
       "length": 6,
       "value": "\"mmid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10767,
+      "offset": 11111,
       "length": 10,
       "value": "\"ifscCode\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10824,
+      "offset": 11168,
       "length": 26,
       "value": "\"beneficiaryAccountNumber\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10890,
+      "offset": 11234,
       "length": 19,
       "value": "\"beneficiarydetail\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 10942,
+      "offset": 11286,
       "length": 13,
       "value": "\"api_version\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11006,
+      "offset": 11350,
       "length": 5,
       "value": "\"iOS\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11043,
+      "offset": 11387,
       "length": 11,
       "value": "\"cancelTxn\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11083,
+      "offset": 11427,
       "length": 8,
       "value": "\"cancel\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11117,
+      "offset": 11461,
       "length": 3,
       "value": "\"2\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11155,
+      "offset": 11499,
       "length": 10,
       "value": "\"12345678\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11199,
+      "offset": 11543,
       "length": 33,
       "value": "\"application\/json; charset=utf-8\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11262,
+      "offset": 11606,
       "length": 9,
       "value": "\"success\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11301,
+      "offset": 11645,
       "length": 9,
       "value": "\"failure\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11339,
+      "offset": 11683,
       "length": 8,
       "value": "\"IINAPP\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11373,
+      "offset": 11717,
       "length": 5,
       "value": "\"UPI\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11410,
+      "offset": 11754,
       "length": 10,
       "value": "\"IINAPPTV\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11460,
+      "offset": 11804,
       "length": 20,
       "value": "\"TRANSACTION_STATUS\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11505,
+      "offset": 11849,
       "length": 4,
       "value": "\"U1\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11535,
+      "offset": 11879,
       "length": 5,
       "value": "\"TXN\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11566,
+      "offset": 11910,
       "length": 5,
       "value": "\"P2M\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11628,
+      "offset": 11972,
       "length": 9,
       "value": "\"payment\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11729,
+      "offset": 12073,
       "length": 23,
       "value": "\"https:\/\/info.payu.in\/\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11808,
+      "offset": 12152,
       "length": 23,
       "value": "\"https:\/\/test.payu.in\/\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11890,
+      "offset": 12234,
       "length": 25,
       "value": "\"https:\/\/secure.payu.in\/\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 11968,
+      "offset": 12312,
       "length": 23,
       "value": "\"https:\/\/test.payu.in\/\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 12045,
+      "offset": 12389,
       "length": 22,
       "value": "\"https:\/\/api.payu.in\/\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 12115,
+      "offset": 12459,
       "length": 26,
       "value": "\"https:\/\/apitest.payu.in\/\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 12192,
+      "offset": 12536,
       "length": 33,
       "value": "\"https:\/\/pingupi.axisbank.co.in\/\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 12270,
+      "offset": 12614,
       "length": 32,
       "value": "\"https:\/\/upiuat.axisbank.co.in\/\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 12327,
+      "offset": 12671,
       "length": 10,
       "value": "\"_payment\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 12371,
+      "offset": 12715,
       "length": 17,
       "value": "\"sdk\/transaction\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 12415,
+      "offset": 12759,
       "length": 29,
       "value": "\"merchant\/postservice?form=2\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 12467,
+      "offset": 12811,
       "length": 28,
       "value": "\"payment-mode\/v1\/sdk-plugin\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 12516,
+      "offset": 12860,
       "length": 23,
       "value": "\"v1\/v2\/sdk\/servertoken\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 12570,
+      "offset": 12914,
       "length": 21,
       "value": "\"upi-plugin\/v1\/token\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14192,
+      "offset": 14536,
       "length": 5,
       "value": "\"GET\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14218,
+      "offset": 14562,
       "length": 6,
       "value": "\"POST\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14298,
+      "offset": 14642,
       "length": 35,
       "value": "\"application\/x-www-form-urlencoded\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14377,
+      "offset": 14721,
       "length": 50,
       "value": "\"application\/x-www-form-urlencoded; charset=utf-8\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14480,
+      "offset": 14824,
       "length": 6,
       "value": "\"Back\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14518,
+      "offset": 14862,
       "length": 21,
       "value": "\"Cancel Transaction?\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14565,
+      "offset": 14909,
       "length": 5,
       "value": "\"YES\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14595,
+      "offset": 14939,
       "length": 4,
       "value": "\"NO\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14657,
+      "offset": 15001,
       "length": 40,
       "value": "\"Do you want to cancel this transaction\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14750,
+      "offset": 15094,
       "length": 21,
       "value": "\"(\\d*)(\\.)?(\\d*)?\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14799,
+      "offset": 15143,
       "length": 51,
       "value": "\"[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14878,
+      "offset": 15222,
       "length": 18,
       "value": "\"^[5-9][0-9]{11}$\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 14927,
+      "offset": 15271,
       "length": 21,
       "value": "\"^#([A-Fa-f0-9]{6})$\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 15001,
+      "offset": 15345,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 15024,
+      "offset": 15368,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 15055,
+      "offset": 15399,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 15084,
+      "offset": 15428,
       "length": 3,
       "value": "502"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 15119,
+      "offset": 15463,
       "length": 3,
       "value": "103"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 15155,
+      "offset": 15499,
       "length": 3,
       "value": "104"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 15193,
+      "offset": 15537,
       "length": 3,
       "value": "105"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 15231,
+      "offset": 15575,
       "length": 3,
       "value": "500"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 15261,
+      "offset": 15605,
       "length": 3,
       "value": "501"
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 15921,
+      "offset": 16265,
       "length": 89,
       "value": "\"Device registration attempts for the day are exhausted. Please try again after 24 hours\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16042,
+      "offset": 16386,
       "length": 81,
       "value": "\"There was an error verifying your payment. Please try again or check back later\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16160,
+      "offset": 16504,
       "length": 80,
       "value": "\"There was an error checking your balance. Please try again or check back later\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16272,
+      "offset": 16616,
       "length": 86,
       "value": "\"There was an error verifying your card details. Please try again or check back later\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16393,
+      "offset": 16737,
       "length": 76,
       "value": "\"There was an error changing your PIN. Please try again or check back later\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16506,
+      "offset": 16850,
       "length": 24,
       "value": "\"Message sending failed\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16574,
+      "offset": 16918,
       "length": 42,
       "value": "\"Message Sending failed with UnknownError\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16655,
+      "offset": 16999,
       "length": 26,
       "value": "\"Mobile number mismatched\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16717,
+      "offset": 17061,
       "length": 23,
       "value": "\"MPIN set successfully\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16783,
+      "offset": 17127,
       "length": 30,
       "value": "\"Account deleted successfully\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16861,
+      "offset": 17205,
       "length": 35,
       "value": "\"Account deregistered successfully\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 16936,
+      "offset": 17280,
       "length": 27,
       "value": "\"MPIN changed successfully\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17000,
+      "offset": 17344,
       "length": 24,
       "value": "\"VPA saved successfully\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17063,
+      "offset": 17407,
       "length": 26,
       "value": "\"VPA deleted successfully\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17128,
+      "offset": 17472,
       "length": 26,
       "value": "\"VPA updated successfully\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17184,
+      "offset": 17528,
       "length": 31,
       "value": "\"User canceled the transaction\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17252,
+      "offset": 17596,
       "length": 28,
       "value": "\"User canceled the sms flow\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17313,
+      "offset": 17657,
       "length": 19,
       "value": "\"Handshake success\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17364,
+      "offset": 17708,
       "length": 18,
       "value": "\"Handshake failed\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17415,
+      "offset": 17759,
       "length": 24,
       "value": "\"UPI bolt not supported\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17474,
+      "offset": 17818,
       "length": 27,
       "value": "\"Method bolt not supported\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17530,
+      "offset": 17874,
       "length": 19,
       "value": "\"BE token is valid\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17573,
+      "offset": 17917,
       "length": 10,
       "value": "\"Time out\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17610,
+      "offset": 17954,
       "length": 13,
       "value": "\"Invalid URL\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17652,
+      "offset": 17996,
       "length": 15,
       "value": "\"Invalid token\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17705,
+      "offset": 18049,
       "length": 25,
       "value": "\"Invalid payment request\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17768,
+      "offset": 18112,
       "length": 29,
       "value": "\"Payment not initialised yet\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17832,
+      "offset": 18176,
       "length": 60,
       "value": "\"Something went wrong. Please try again or check back later\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 17920,
+      "offset": 18264,
       "length": 60,
       "value": "\" - SDK not found. Please check your framework dependencies\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18023,
+      "offset": 18367,
       "length": 31,
       "value": "\"Invalid check balance request\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18100,
+      "offset": 18444,
       "length": 34,
       "value": "\"Invalid Activate Account request\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18178,
+      "offset": 18522,
       "length": 32,
       "value": "\"Invalid Remove Account request\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18251,
+      "offset": 18595,
       "length": 29,
       "value": "\"Invalid Change Mpin request\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18320,
+      "offset": 18664,
       "length": 28,
       "value": "\"Invalid Update VPA request\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18372,
+      "offset": 18716,
       "length": 9,
       "value": "\"Unknown\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18443,
+      "offset": 18787,
       "length": 9,
       "value": "\"SAVINGS\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18475,
+      "offset": 18819,
       "length": 8,
       "value": "\"CREDIT\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18507,
+      "offset": 18851,
       "length": 9,
       "value": "\"CURRENT\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18570,
+      "offset": 18914,
       "length": 6,
       "value": "\"AXIS\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18597,
+      "offset": 18941,
       "length": 6,
       "value": "\"HDFC\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18624,
+      "offset": 18968,
       "length": 6,
       "value": "\"BHIM\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18685,
+      "offset": 19029,
       "length": 33,
       "value": "\"OlivePayLibrary.OliveUpiManager\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18745,
+      "offset": 19089,
       "length": 12,
       "value": "\"CLServices\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18784,
+      "offset": 19128,
       "length": 36,
       "value": "\"PayUUPIBoltCoreKit.PayUUPIBoltCore\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 18990,
+      "offset": 19334,
       "length": 4,
       "value": "\"VA\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 19023,
+      "offset": 19367,
       "length": 4,
       "value": "\"AC\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 19054,
+      "offset": 19398,
       "length": 4,
       "value": "\"AD\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/Constants\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 19092,
+      "offset": 19436,
       "length": 4,
       "value": "\"MI\""
     },
@@ -11638,49 +12257,42 @@
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 822,
-      "length": 66,
-      "value": "\"5CCA90F2BF966BC9D02EC3F4FF31C8D11EEAA8E52CDBC488416F2C8DDEF66788\""
-    },
-    {
-      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
-      "kind": "StringLiteral",
-      "offset": 981,
+      "offset": 1149,
       "length": 6,
       "value": "\"pgId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 1278,
+      "offset": 1572,
       "length": 9,
       "value": "\"default\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 1310,
+      "offset": 1604,
       "length": 8,
       "value": "\"IINAPP\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 1338,
+      "offset": 1632,
       "length": 5,
       "value": "\"UPI\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 1512,
+      "offset": 1806,
       "length": 13,
       "value": "\"merchChanId\""
     },
     {
       "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/upi-plugin-ios\/Dependency\/PayUUPIBoltKit\/PayUUPIBoltKit\/Internal Files\/API Layer\/Auth\/Models\/PGDetailAPIResponseModel.swift",
       "kind": "StringLiteral",
-      "offset": 1566,
+      "offset": 1860,
       "length": 9,
       "value": "\"merchId\""
     },

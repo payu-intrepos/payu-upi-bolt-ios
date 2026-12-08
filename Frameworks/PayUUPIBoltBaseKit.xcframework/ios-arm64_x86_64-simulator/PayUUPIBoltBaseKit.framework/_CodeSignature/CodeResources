@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/PayUUPIBoltBaseKit-Swift.h</key>
 		<data>
-		xHxpMi59d9cSXj1ozMKOWRj5nGo=
+		z0Em0qpiCtvBFDQiDu54BbYdkCI=
 		</data>
 		<key>Headers/PayUUPIBoltBaseKit.h</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		ZNgdDzauBiOARTxJITpLyyouRqY=
+		iLwPi822RcRUx/4OStQ8OgQ1hfU=
 		</data>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		EX9f/xvdHGWO9eMO2eHjVprMh0E=
+		x8QPB5sp6syIoo4ibY8Aa/90b7M=
 		</data>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		/8Qz5H6hDEjiyV70T4clQJ4EI50=
+		9MRf2QrsBNxf4vfydbHCuFJqqd0=
 		</data>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		hnJcGx+feFrzKFup7FUBYyyjI0A=
+		QyvXDTu+PVfW17tTnFbwDMsI3j0=
 		</data>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		/8Qz5H6hDEjiyV70T4clQJ4EI50=
+		9MRf2QrsBNxf4vfydbHCuFJqqd0=
 		</data>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		EONK5MvxfPI7Q+usdPwfPgkFjjA=
+		B9Asw1Um+lZoEteRIczLu6odD2I=
 		</data>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		EX9f/xvdHGWO9eMO2eHjVprMh0E=
+		x8QPB5sp6syIoo4ibY8Aa/90b7M=
 		</data>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		wY1SHyYM0O46Q8EO0glWTDNHXa0=
+		g/5l/zGWzp6QZrd1tU8bF4AAPN0=
 		</data>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		YkYchofGcfr0gy1CUxKJZggqlpE=
+		RY9hZnrfHcGH0XfR0+AvPacA05Q=
 		</data>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		wY1SHyYM0O46Q8EO0glWTDNHXa0=
+		g/5l/zGWzp6QZrd1tU8bF4AAPN0=
 		</data>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		W1e4o0HWJeN5McvA/HYR1VIX1NU=
+		6Q2wTVd+bi//AxmlqbOW+qxTF4c=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -71,7 +71,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FRvGx6vCI9eANRG6iaL31Pnx25u2O565jJdDT5Vm2RM=
+			RMrwJJu1a7utZHMz706HfQRfncVny0Ua0t06/zVg1ZM=
 			</data>
 		</dict>
 		<key>Headers/PayUUPIBoltBaseKit.h</key>
@@ -85,70 +85,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lWGZxDWlt9jLMiV9TK/O4v5zEFkB+fiBIyOSxuhoHMI=
+			qO/3D6FKOU8s3/Q4I7fpYnsGd/om+PfLPUAKH66xAnI=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			53fWvsgvJegNJkFWd+nVo6lE1RCD+Ar2KpXxds5p8Qc=
+			9qkDdm28+spWCZrZ0UX3qFH/JcF8kmzvBvdhGWTB6II=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/2mWnUPYtRa6NyQzpYKAruB+0wxEPooRBYIRh0VGt5o=
+			U1zlNdEKVArGjHxXzXwH5mOBGranFkek6kuHI+SOx7E=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			53fWvsgvJegNJkFWd+nVo6lE1RCD+Ar2KpXxds5p8Qc=
+			9qkDdm28+spWCZrZ0UX3qFH/JcF8kmzvBvdhGWTB6II=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wfnqtq+zi7iv2U+fXVjOtgrYpy/xK7KnmWraKe5lZoc=
+			+AhpQyIQH0v5WYI6LsnCR9Hdoz471MI2FstXP19ruZ8=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lWGZxDWlt9jLMiV9TK/O4v5zEFkB+fiBIyOSxuhoHMI=
+			qO/3D6FKOU8s3/Q4I7fpYnsGd/om+PfLPUAKH66xAnI=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ce8rANKRTsxmh719dZp/E9R1I3hMRk5aA9KX3+fbmVU=
+			8KqLpc60j6Wp9c5D3vqdEcN5GJVRdBDw1KbVZRYy00w=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9VAijfQiGDDMqTrH1D6TzUqHFOXu8HcjgJ1sUFtAX9g=
+			i6ia2cgHK6XiiZrTAQ4tBN2GG1CXqllYQXuLPJQejTI=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ce8rANKRTsxmh719dZp/E9R1I3hMRk5aA9KX3+fbmVU=
+			8KqLpc60j6Wp9c5D3vqdEcN5GJVRdBDw1KbVZRYy00w=
 			</data>
 		</dict>
 		<key>Modules/PayUUPIBoltBaseKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kzAPmsVvJJo3mFmEt0BKp6BcmJRHdgfrRFvzIM09SIc=
+			Ub7Y1zUUVTi5MxL+LDWWBvWCMz5Bf9lXa+vyGZqpXaw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
