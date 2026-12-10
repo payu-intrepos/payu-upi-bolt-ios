@@ -1,13 +1,13 @@
 {
-  "originHash" : "38e6b7ddbe799ea91253a1c0d99417c84df28e55b07388b5d309a043c5964985",
+  "originHash" : "75250776e2cf85109d1b09e3d5eb8200dadeaf92787fe8b911f3dc057e633a4a",
   "pins" : [
     {
       "identity" : "payuanalytics-ios",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/payu-intrepos/PayUAnalytics-iOS.git",
       "state" : {
-        "revision" : "5531c51a199d25780459f3285b198dfc13f3f990",
-        "version" : "4.0.2"
+        "revision" : "2964afc21d089d05f4abef205cb3ed4c825d91dd",
+        "version" : "4.1.0"
       }
     },
     {
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/payu-intrepos/PayUCrashReporter-iOS.git",
       "state" : {
-        "revision" : "104535b2a4a827802c66cfd578efb0d507614f20",
-        "version" : "4.0.2"
+        "revision" : "bd8e6c99af9221077d71aea531446e14bdb6a1fa",
+        "version" : "4.0.3"
       }
     },
     {
